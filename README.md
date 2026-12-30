@@ -48,7 +48,7 @@ Pages CMS generates a stable ID for each new series talk. The IDs of migrated ta
 
 - Addresses and Sermons each have topic pages and individual entries. Teaching Series shows talks in sequence and links to shared resources.
 - Written Works separates articles, reviews, commendations, and blessings and prayers.
-- Edit the starter Resources and About pages in `src/static-pages/`. Their navigation labels and original-site links are configured in `src/lib/archive.ts`. The homepage uses the portrait from the [original Wix homepage](https://www.bishopgrahamdow.com/).
+- Edit the Resources and About content in `src/static-pages/`. Photographs and covers are served from `public/images/archive/`. Their navigation labels are configured in `src/lib/archive.ts`. The homepage uses the portrait from the [original Wix homepage](https://www.bishopgrahamdow.com/).
 
 ## Pages CMS
 
@@ -56,7 +56,7 @@ Pages CMS generates a stable ID for each new series talk. The IDs of migrated ta
 
 ## Not implemented
 
-The Resources and About pages currently link to the original for their full material. Search, filtering, pagination and deployment are future work.
+The archive has a static search index. Deployment and additional archive filters are future work.
 
 ## Git
 

@@ -5,7 +5,6 @@ export interface Category {
   title: string;
   description?: string;
   type?: CollectionEntry<'written-works'>['data']['type'];
-  legacyPath?: string;
 }
 
 interface Section {
@@ -13,6 +12,7 @@ interface Section {
   title: string;
   description: string;
   categories: Category[];
+  staticPages?: true;
 }
 
 const christianYear = { slug: 'christian-year', title: 'The Christian Year' };
@@ -66,23 +66,25 @@ export const sections: Section[] = [
   },
   {
     slug: 'resources',
+    staticPages: true,
     title: 'Resources',
     description: 'Books, recordings on CD and DVD, and photographs.',
     categories: [
-      { slug: 'books', title: 'Books', description: 'Books written by Graham Dow.', legacyPath: 'book-reviews' },
-      { slug: 'cds-and-dvds', title: 'CDs and DVDs', description: 'The catalogue of physical recordings from the original website.', legacyPath: 'resources' },
-      { slug: 'photos', title: 'Photos', description: 'Photographs of Graham and Molly Dow and the places connected with their ministry.', legacyPath: 'photos' },
+      { slug: 'books', title: 'Books', description: 'Books written by Graham Dow.' },
+      { slug: 'cds-and-dvds', title: 'CDs and DVDs', description: 'CD catalogue and links to the video recordings.' },
+      { slug: 'photos', title: 'Photos', description: 'Photographs of Graham and Molly Dow and the places connected with their ministry.' },
     ],
   },
   {
     slug: 'about',
+    staticPages: true,
     title: 'About',
     description: 'Biographical material about Bishop Graham Dow and Molly Dow.',
     categories: [
-      { slug: 'general-cv', title: 'General CV', description: 'An overview of Bishop Graham Dow’s life and ministry.', legacyPath: 'biography' },
-      { slug: 'particular-interests', title: 'CV of Particular Interests', description: 'Bishop Graham Dow’s work and interests, including his links with the wider Anglican Church.', legacyPath: 'copy-of-published-articles' },
-      { slug: 'biographical-clips', title: 'Biographical Clips', description: 'Biographical essays and accounts from different periods of Bishop Graham Dow’s ministry.', legacyPath: 'copy-of-cv-of-particular-interests' },
-      { slug: 'molly-dow', title: 'Molly Dow', description: 'Molly Dow’s teaching and writing, with links to her sermons and addresses in the archive.', legacyPath: 'molly' },
+      { slug: 'general-cv', title: 'General CV', description: 'An overview of Bishop Graham Dow’s life and ministry.' },
+      { slug: 'particular-interests', title: 'CV of Particular Interests', description: 'Bishop Graham Dow’s work and interests, including his links with the wider Anglican Church.' },
+      { slug: 'biographical-clips', title: 'Biographical Clips', description: 'Biographical essays and accounts from different periods of Bishop Graham Dow’s ministry.' },
+      { slug: 'molly-dow', title: 'Molly Dow', description: 'Molly Dow’s teaching and writing, with links to her sermons and addresses in the archive.' },
     ],
   },
 ];

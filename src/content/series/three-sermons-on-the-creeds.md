@@ -1,7 +1,7 @@
 ---
 title: "Three Sermons on the Creeds"
 year: 2019
-description: "the Jesus section of the Apostles and Nicene Creeds\n\nTo download a comparison of the Creeds go to 1-1 below\n\nFor a sermon by Molly Dow on God our Father go to the website section More-MOLLY"
+description: "the Jesus section of the Apostles and Nicene Creeds\n\nTo download a comparison of the Creeds go to 1-1 below\n\nMolly Dow’s sermon God the Father appears under Related talks."
 topic: "bible-teaching"
 relatedTalks: ["god-the-father"]
 talks:

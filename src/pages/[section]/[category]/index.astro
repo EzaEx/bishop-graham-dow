@@ -20,6 +20,7 @@ export const getStaticPaths = (async () => {
 const { section, categories, category, entries } = Astro.props;
 const staticPages = import.meta.glob<MarkdownInstance<Record<string, never>>>('../../../static-pages/*/*.md', { eager: true });
 const StaticContent = staticPages[`../../../static-pages/${section.slug}/${category.slug}.md`]?.Content;
+if (section.staticPages && !StaticContent) throw new Error(`Missing static content for /${section.slug}/${category.slug}/.`);
 const crumbs = [{ title: section.title, href: `/${section.slug}/` }];
 const preferredOrder = [
   'Easter Day Articles', 'General Teaching Articles', 'Bible Teaching Articles', 'Healing Articles',
@@ -52,16 +53,9 @@ const orderedGroups = [...groups].sort(([a], [b]) => groupOrder(a) - groupOrder(
         </ul>
       </nav>
       <div class="section-content">
-        {category.legacyPath ? (
+        {StaticContent ? (
           <div class="static-content">
-            {StaticContent && <div class="prose"><StaticContent /></div>}
-            {section.slug === 'about' && category.slug === 'molly-dow' && (
-              <div class="related-links">
-                <a href="/addresses/molly-dow/">Molly Dow’s addresses <span aria-hidden="true">→</span></a>
-                <a href="/sermons/molly-dow/">Molly Dow’s sermons <span aria-hidden="true">→</span></a>
-              </div>
-            )}
-            <a class="button" href={`https://www.bishopgrahamdow.com/${category.legacyPath}`}>View {category.title} on the original site <span aria-hidden="true">↗</span></a>
+            <div class="prose"><StaticContent /></div>
           </div>
         ) : talks.length ? (
           <>

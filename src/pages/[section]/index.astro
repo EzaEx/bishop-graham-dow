@@ -10,7 +10,7 @@ export const getStaticPaths = (async () => {
     const sectionEntries = entries.filter((entry) => entryLocation(entry).section.slug === section.slug);
     const categories = sectionCategories(section, sectionEntries).map((category) => ({
       ...category,
-      count: category.legacyPath ? undefined : sectionEntries.filter((entry) => entryLocation(entry).category.slug === category.slug).length,
+      count: section.staticPages ? undefined : sectionEntries.filter((entry) => entryLocation(entry).category.slug === category.slug).length,
     }));
     return { params: { section: section.slug }, props: { section, categories } };
   });
