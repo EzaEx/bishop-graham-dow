@@ -198,7 +198,7 @@ export function entryMetadata(entry: ArchiveEntry) {
   return [
     type === 'Other' ? undefined : type,
     dateLabel(date, year),
-    talk?.speaker,
+    talk && (talk.speaker?.trim() || 'Graham Dow'),
     talk?.location,
     talk?.durationMinutes === undefined ? undefined : `${talk.durationMinutes} min`,
   ].filter(Boolean);

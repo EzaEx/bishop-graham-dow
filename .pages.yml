@@ -26,7 +26,7 @@ content:
       - { name: description, label: Short description, type: text }
       - { name: topic, label: Topic, type: string, required: true }
       - { name: location, label: Location, type: string }
-      - { name: speaker, label: Speaker, type: string }
+      - { name: speaker, label: Speaker (if not Graham Dow), type: string }
       - { name: durationMinutes, label: Duration in minutes, type: number }
       - name: recordingUrl
         label: Recording link
@@ -87,7 +87,7 @@ content:
             description: Leave blank to use the series topic.
             type: string
           - { name: location, label: Location, type: string }
-          - { name: speaker, label: Speaker, type: string }
+          - { name: speaker, label: Speaker (if not Graham Dow), type: string }
           - { name: durationMinutes, label: Duration in minutes, type: number }
           - name: recordingUrl
             label: Recording link
