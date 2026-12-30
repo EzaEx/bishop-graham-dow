@@ -5,7 +5,7 @@ date: "2009-03-28"
 year: 2009
 description: "'Without faith it is impossible to please God'"
 topic: "church-ministry"
-location: "Carlisle cathedral"
+location: "carlisle-cathedral"
 transcriptUrl: "https://www.dropbox.com/sh/r1mfpde25jzdptf/AAAkHmwsji_Bsauw-ybzMBWba?dl=0"
 ---
 

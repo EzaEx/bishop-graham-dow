@@ -11,7 +11,7 @@ talks:
     type: "Address"
     year: 2014
     description: "Bible teaching on the effect of serious sin on subsequent generations is born out by several illustrations. Blessings are central to God's purposes for those who obey him and we are called to share in his work of blessing. Far-reaching curses are the consequences of sin, and delivered by evil spirits. These curses will affect generations until the curses are broken by the victory of Jesus and through confession and repentance."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     recordingUrl: "https://www.dropbox.com/sh/c26qpk3lg7l464t/AAAnu60MSwK9yRQ8vAtrNpsQa?dl=0"
     durationMinutes: 77
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4f7yil>)\n\n**Original listing:** 3-1 Dealing With Generational Sin 77 mins\n\n**Source section:** Healing Ministry Addresses -courses\n\n[Click here](<https://www.dropbox.com/sh/c26qpk3lg7l464t/AAAnu60MSwK9yRQ8vAtrNpsQa?dl=0>) to download or listen to the address, and to download and print the accompanying booklet. Also to download and print a prayer to deal with generational sin\n"
@@ -20,7 +20,7 @@ talks:
     type: "Address"
     year: 2014
     description: "In scripture, land is a central gift by God to his people. But it is not neutral: it is covenanted land such that God requires us to live on it in the way that pleases him. Serious sin pollutes the ground on which the sin occurs; it allows Satan to cause demonic spirits to reside on the land until the land is cleansed."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     durationMinutes: 43
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iaqv4>)\n\n**Original listing:** 3-2a Healing the Land part 1 Land and It's Pollution 43 mins\n\n**Source section:** Healing Ministry Addresses -courses\n"
   - id: "4f12bfac-d3d3-48cf-a9ce-1467ae659e98"
@@ -28,7 +28,7 @@ talks:
     type: "Address"
     year: 2014
     description: "From her extensive experience, Jane describes how to form the teams and how they might operate"
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     speaker: "Jane Beaumont"
     durationMinutes: 54
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iaqv4>)\n\n**Original listing:** 3-2b Healing the Land part 2 Building Teams to Heal the Land Jane Beaumont 54 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
@@ -37,7 +37,7 @@ talks:
     type: "Address"
     year: 2014
     description: "We are all wounded at different points in life by what people say to us and do to us, and through circumstances."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     durationMinutes: 26
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iqurq>)\n\n**Original listing:** 3-3a Healing of Memories part 1 Our Wounds 26 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
   - id: "a9e9b5a5-b587-45a6-9798-a2f0822efe6b"
@@ -45,7 +45,7 @@ talks:
     type: "Address"
     year: 2014
     description: "Our reaction to the wounds is often fear; we also have aggressive and passive reactions. Entrenched sins create a broken spirit. Relationships contain elements of bondage. Jesus loves to heal by breaking bondages, forgiving sins, reviving our spirit and brining his presence into our memories."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     durationMinutes: 70
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iqurq>)\n\n**Original listing:** 3-3b part 2 Our sins- reaction to the wounds, a broken spirit and bondage 70 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
 ---

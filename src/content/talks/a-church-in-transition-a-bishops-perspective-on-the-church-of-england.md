@@ -4,7 +4,7 @@ type: "Address"
 year: 2010
 description: "address to students at Ridley Hall Theological College, Cambridge in 2010\n\nThe Church is experiencing major changes. The address offers 7 marks of our society which give us an uncomfortable time if we are to stand for God's fundamental principles for a healthy society."
 topic: "church-ministry"
-location: "Ridley Hall Theological College, Cambridge"
+location: "ridley-hall-theological-college-cambridge"
 transcriptUrl: "https://www.dropbox.com/sh/eteyytbawy9uifn/AAAlvKMJngxVUQf91ulTiBswa?dl=0"
 ---
 

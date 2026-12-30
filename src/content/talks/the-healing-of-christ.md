@@ -5,7 +5,7 @@ date: "2010-06-22"
 year: 2010
 description: "More than any other this address presents the heart of what has been uppermost in my ministry for many years. It is a personal testimony to how God called me into his healing ministry. Jesus commissions every believer to heal the sick; he gives us his authority to heal and to show his compassion in a world of brokenness. The address concludes with invitations to receive Jesus, to receive healing, for fathers and children to be reconciled and for the challenge to forgive completely those who have hurt us."
 topic: "healing-and-deliverance"
-location: "Manchester"
+location: "manchester"
 recordingUrl: "https://www.dropbox.com/scl/fi/v6tgs29deu59cw9tpo45c/AVH1-The-Healing-of-Christ..mp4?rlkey=rkvmuhgbwrssr5dj4oki4d0c1&dl=0"
 durationMinutes: 48
 ---

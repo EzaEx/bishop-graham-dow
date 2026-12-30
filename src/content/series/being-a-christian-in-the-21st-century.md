@@ -9,7 +9,7 @@ talks:
     type: "Address"
     year: 2012
     description: "First we need to understand our society. I give seven principal marks. St. John uses Jesus' dialogue with Pilate to show that followers of Jesus belong to the true reality, the true kingdom that is from heaven with Jesus. This is the kingdom where ultimate authority lies with God and King Jesus. In a minority situation, believers must hold firm."
-    location: "Church Stretton"
+    location: "church-stretton"
     recordingUrl: "https://www.dropbox.com/sh/sukwz3pv8xcsis4/AAA4k5O6bBqEEBFOx0qWmNqKa?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/sukwz3pv8xcsis4/AAA4k5O6bBqEEBFOx0qWmNqKa?dl=0"
     durationMinutes: 65
@@ -19,7 +19,7 @@ talks:
     type: "Address"
     year: 2012
     description: "In the well-known picture of the vine and the branches in John 15 Jesus teaches how a church that is centred on him will make an impact; it will bear fruit for Jesus in world that needs him."
-    location: "Church Stretton"
+    location: "church-stretton"
     recordingUrl: "https://www.dropbox.com/sh/11qgl8hob6lx7jm/AACPwK4SYMvsQ-FYOCijzUdTa?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/11qgl8hob6lx7jm/AACPwK4SYMvsQ-FYOCijzUdTa?dl=0"
     durationMinutes: 46
@@ -29,7 +29,7 @@ talks:
     type: "Address"
     year: 2012
     description: "Effective mission today is not bad news, but good news; not just words, but works; not doctrine, but stories; not instruction, but parable; not ritual, but worship; not commands, but interpretation; not condemnation, but blessing; not power, but service."
-    location: "Church Stretton"
+    location: "church-stretton"
     recordingUrl: "https://www.dropbox.com/sh/zbfiy1vequufpxh/AABwCxWp_Yp6QP1a0DRMpM80a?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/zbfiy1vequufpxh/AABwCxWp_Yp6QP1a0DRMpM80a?dl=0"
     durationMinutes: 72
@@ -39,7 +39,7 @@ talks:
     type: "Address"
     year: 2012
     description: "'Without faith it is impossible to please God'. Hebrews chapter 11 teaches us that the key to effective work for God is faith: faith that is expressed in belief, in hope and in action."
-    location: "Church Stretton"
+    location: "church-stretton"
     recordingUrl: "https://www.dropbox.com/sh/9lcytsec3uojomf/AAB9YKcoIB_EGefDkDQe6GG6a?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/9lcytsec3uojomf/AAB9YKcoIB_EGefDkDQe6GG6a?dl=0"
     durationMinutes: 58

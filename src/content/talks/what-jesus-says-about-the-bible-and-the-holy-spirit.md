@@ -5,7 +5,7 @@ date: "2017-06-04"
 year: 2017
 description: "Matthew 6.17-30; Ezekiel 36. 23-27\n\nJesus' scriptures were the Old Testament, and on the road to Emmaus (Luke 24) he expounds them as all about him, the Messiah. His coming fulfils their promises. Jesus fully recognises the authority of the scriptures but expands the scope of their commands. He corrects his accusers from them and asserts them against the devil. Jesus promises that the Spirit will make the truth of Jesus known to his followers.We must seek for the Spirit to give us the understanding of the Bible that Jesus had."
 topic: "bible-teaching"
-location: "Romiley"
+location: "romiley"
 recordingUrl: "https://www.dropbox.com/sh/6h0e25757avhxr1/AABPCql77rRr2i6KNI1gJroEa?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/6h0e25757avhxr1/AABPCql77rRr2i6KNI1gJroEa?dl=0"
 durationMinutes: 31

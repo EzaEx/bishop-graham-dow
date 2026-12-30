@@ -97,7 +97,7 @@ export const navigation = [
 ];
 
 type StoredTalk = CollectionEntry<'talks'> | CollectionEntry<'seriesTalks'>;
-type TalkEntry = StoredTalk & { topic: Category };
+type TalkEntry = StoredTalk & { topic: Category; location?: string };
 export type ArchiveEntry = TalkEntry | CollectionEntry<'written-works'>;
 type SeriesEntry = CollectionEntry<'series'>;
 
@@ -163,14 +163,16 @@ export function seriesPath(entry: SeriesEntry) {
 }
 
 export async function getTalkEntries(): Promise<TalkEntry[]> {
-  const [standalone, seriesTalks, topics] = await Promise.all([
-    getCollection('talks'), getCollection('seriesTalks'), getCollection('topics'),
+  const [standalone, seriesTalks, topics, locations] = await Promise.all([
+    getCollection('talks'), getCollection('seriesTalks'), getCollection('topics'), getCollection('locations'),
   ]);
   const categories = new Map(topics.map((topic) => [topic.id, { slug: topic.id, title: topic.data.title }]));
+  const locationTitles = new Map(locations.map((location) => [location.id, location.data.title]));
   const other = { slug: 'other', title: 'Other Topics' };
   return [...standalone, ...seriesTalks].map((entry) => ({
     ...entry,
     topic: categories.get(entry.data.topic) ?? other,
+    location: entry.data.location ? locationTitles.get(entry.data.location) : undefined,
   }));
 }
 
@@ -205,7 +207,7 @@ export function entryMetadata(entry: ArchiveEntry) {
     type === 'Other' ? undefined : type,
     dateLabel(date, year),
     talk && (talk.speaker?.trim() || 'Graham Dow'),
-    talk?.location,
+    entry.collection === 'written-works' ? undefined : entry.location,
     talk?.durationMinutes === undefined ? undefined : `${talk.durationMinutes} min`,
   ].filter(Boolean);
 }

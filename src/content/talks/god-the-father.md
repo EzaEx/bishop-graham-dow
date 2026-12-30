@@ -5,7 +5,7 @@ date: "2019-03-17"
 year: 2019
 description: "(first in the series on The Creeds)"
 topic: "molly-dow"
-location: "Romiley"
+location: "romiley"
 speaker: "Molly Dow"
 recordingUrl: "https://www.dropbox.com/sh/wyi5noj1kux8upk/AADP5fUjmIF4Sv4ok5blqAoca?dl=0"
 durationMinutes: 21

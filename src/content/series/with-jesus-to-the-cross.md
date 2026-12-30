@@ -9,7 +9,7 @@ talks:
     type: "Address"
     year: 2015
     description: "An anonymous woman anoints Jesus for burial with a beautiful act of worship. Then the Passover 'last supper' foreshadows Holy Communion with broken bread and wine. Jesus sees beyond his forthcoming death and Peter's denial to the fulfilment of the Kingdom of God. In the distress of Gethsemane he surrenders to his Father's will. He is the Son fulfilling what Israel could not do."
-    location: "Deane Parish Church, Bolton"
+    location: "deane-parish-church-bolton"
     recordingUrl: "https://www.dropbox.com/sh/d6qyjuoj4ocshgs/AAARoKO2co6xkRGybDEnjWrba?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/d6qyjuoj4ocshgs/AAARoKO2co6xkRGybDEnjWrba?dl=0"
     durationMinutes: 49
@@ -19,7 +19,7 @@ talks:
     type: "Address"
     year: 2015
     description: "Jesus shows full dignity as from this point on, he becomes no longer an initiator but a receiver of what others will do to him. The primary charge against him is that he claims to be The Messiah. It is a bad day for humanity; only Jesus shows any righteousness. Isaiah 53 has foretold in so many details all that unfolds as Jesus bears our sins."
-    location: "Deane Parish Church, Bolton"
+    location: "deane-parish-church-bolton"
     recordingUrl: "https://www.dropbox.com/sh/etolvdrgfmpwdpk/AABu492x8SBF0hz3FHBAaRfta?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/etolvdrgfmpwdpk/AABu492x8SBF0hz3FHBAaRfta?dl=0"
     durationMinutes: 54
@@ -29,7 +29,7 @@ talks:
     type: "Address"
     year: 2015
     description: "Pilate several times calls Jesus 'the king of the Jews'; but to satisfy the crowds he hands Jesus over to be flogged and crucified. In great irony, he releases the agitator Bar-Abbas (meaning son of the father). This is stark personal exchange: Jesus dies a rebel's death, that we, the rebels, may go free. Psalm 22 is fulfilled in Jesus' cry of abandonment and the supernatural darkness. Jesus will not come down from the cross; he knows he must fulfil his calling to be the suffering Messiah."
-    location: "Deane Parish Church, Bolton"
+    location: "deane-parish-church-bolton"
     recordingUrl: "https://www.dropbox.com/sh/wb07a2h2eazx2nb/AADvD20gD0_Mb6r86773U5Fda?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/wb07a2h2eazx2nb/AADvD20gD0_Mb6r86773U5Fda?dl=0"
     durationMinutes: 40

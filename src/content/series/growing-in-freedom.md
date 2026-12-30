@@ -9,7 +9,7 @@ talks:
     type: "Address"
     year: 2014
     description: "Our sense of IDENTITY is crucial. When transformed by what God says about us in the scriptures, our new understanding brings freedom in the way we see ourselves and our SECURITY in him. By faith we access all that God has promised, and we view the world with eyes formed by the Kingdom of God."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     recordingUrl: "https://www.dropbox.com/sh/ijl4fuiuuwivp29/AAAYNBYv99H0hbzH7dUWqUhda?dl=0"
     durationMinutes: 73
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk46anbc>)\n\n**Original listing:** 2-1 Who Do You Think You Are? 73 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n\n[Click here](<https://www.dropbox.com/sh/ijl4fuiuuwivp29/AAAYNBYv99H0hbzH7dUWqUhda?dl=0>) to download or listen to the address, and to download and print the accompanying booklet, and to download and print a summary of God's promises in understanding who I am\n"
@@ -18,7 +18,7 @@ talks:
     type: "Address"
     year: 2014
     description: "God created the heavens and the earth and they always belong together. The spiritual realm of heaven, of new creation and Holy Spirit blessing, is always pressing in on us. We engage with this realm when we think and pray positively in agreement with all God's truth. Not to do so is rebellion and gives the devil a foothold. Our healing grows as we fully embrace God's positive truth not only about our identity and security in his kingdom, but also about our bodies, our churches, our relationships and our fruitfulness in ministry."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     recordingUrl: "https://www.dropbox.com/sh/3502xjtyecw160c/AACMvVX7RSQnXH4KJraplmGla?dl=0"
     durationMinutes: 69
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk46lped>)\n\n**Original listing:** 2-2 The Truths That Set Us Free 69 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n\n[Click here](<https://www.dropbox.com/sh/3502xjtyecw160c/AACMvVX7RSQnXH4KJraplmGla?dl=0>) to download or listen to the address, and to download and print the accompanying booklet booklet\n"
@@ -27,7 +27,7 @@ talks:
     type: "Address"
     year: 2014
     description: "Jesus came to destroy the devil's work; this is warfare. We need to understand spiritual warfare and Satan's tactics, and move on to the offensive. We are to take up the war against sin, sickness and evil spirits. We are to learn to do warfare in intercession, praying for the kingdom in every walk of life and moving the mountains that stand in God's way"
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     recordingUrl: "https://www.dropbox.com/sh/nl4vhs329j2jy2z/AACkFgFI43qhmzB6YKoXbuKAa?dl=0"
     durationMinutes: 76
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk46w64g>)\n\n**Original listing:** 2-3 Destroying the Works of the Devil 76 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n\n[Click here](<https://www.dropbox.com/sh/nl4vhs329j2jy2z/AACkFgFI43qhmzB6YKoXbuKAa?dl=0>) to download or listen to the address, and to download and print the accompanying booklet\n"

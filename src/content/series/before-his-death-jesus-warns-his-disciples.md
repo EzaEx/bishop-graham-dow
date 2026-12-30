@@ -9,7 +9,7 @@ talks:
     date: "2013-12-01"
     year: 2013
     description: "This is a funny story to make a point. The bridegroom is the Messiah, the girls are those who should be expecting him. The foolish ones are excluded because 'I do not know you'. Commitment to Jesus is essential to enter God's eternal feast."
-    location: "Romiley"
+    location: "romiley"
     recordingUrl: "https://www.dropbox.com/sh/7s47v7lnmuc1ahl/AAD_OTsApqc9yR7EBllIhUXoa?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/7s47v7lnmuc1ahl/AAD_OTsApqc9yR7EBllIhUXoa?dl=0"
     durationMinutes: 20
@@ -20,7 +20,7 @@ talks:
     date: "2013-12-08"
     year: 2013
     description: "In their calling to follow Jesus, his disciples will face false prophets, wars, natural disasters, persecution and believers falling away. These are like the birth-pains of a woman in labour; they are necessary for the Kingdom of God to come on earth."
-    location: "Romiley"
+    location: "romiley"
     recordingUrl: "https://www.dropbox.com/sh/cxfty607p3mdg56/AADS2dRrjNBIPD84iHS7yAH8a?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/cxfty607p3mdg56/AADS2dRrjNBIPD84iHS7yAH8a?dl=0"
     durationMinutes: 27
@@ -31,7 +31,7 @@ talks:
     date: "2013-12-18"
     year: 2013
     description: "Jesus speaks with a prophet's big picture vision: the fall of Jerusalem in AD 70 and the End of the Age are fused together. This teaches us to view all current history in the light of God's promised End. With cosmic signs and glory the Son of Man will come and the elect will be gathered in.\n\nThe audio recording of this sermon has been lost"
-    location: "Romiley"
+    location: "romiley"
     transcriptUrl: "https://www.dropbox.com/sh/6x87p0qt93f24p1/AAACMjxyyRBc9eisJcvAhm83a?dl=0"
     notes: "\n**Source:** [The Christian Year Sermons](<https://www.bishopgrahamdow.com/copy-of-the-christian-year#comp-kjvit7f4>)\n\n**Original listing:** 4-3 The Coming of the Son of Man Romiley 18.12.13 Matthew 24.15-44\n\n**Source section:** Advent Sermons\n\n[Click here](<https://www.dropbox.com/sh/6x87p0qt93f24p1/AAACMjxyyRBc9eisJcvAhm83a?dl=0>) to read or to download and print the full text of the sermon and the leaflet to accompany the sermon\n"
 ---

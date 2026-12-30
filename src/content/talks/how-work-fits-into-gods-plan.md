@@ -5,7 +5,7 @@ date: "2015-04-19"
 year: 2015
 description: "Work has been greatly neglected in the teaching of the Church. Genesis 1 reveals God as the Perfect Worker. As we are created in his image, the work of all human beings reflects God. We are given 'creative management' of the earth, to work with joy and satisfaction, but with moral responsibility. The goal of work is the kingdom of God on earth, and is seen not so much in fairness, but in generosity."
 topic: "bible-teaching"
-location: "Romiley"
+location: "romiley"
 recordingUrl: "https://www.dropbox.com/sh/uyorwjrwkabaozo/AAAxBVh3MXwVXFt86JKdze2ua?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/uyorwjrwkabaozo/AAAxBVh3MXwVXFt86JKdze2ua?dl=0"
 durationMinutes: 28

@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2011-06-12"
 year: 2011
 topic: "holy-spirit-and-renewal"
-location: "Rushden"
+location: "rushden"
 transcriptUrl: "https://www.dropbox.com/sh/p3mj290atbxfvb3/AACWbc_xFhp8zZ7U6e689b9ba?dl=0"
 ---
 

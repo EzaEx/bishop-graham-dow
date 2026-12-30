@@ -35,7 +35,14 @@ content:
           value: '{basename}'
           label: '{primary}'
           search: title
-      - { name: location, label: Location (if known), type: string }
+      - name: location
+        label: Location (if known)
+        type: reference
+        options:
+          collection: locations
+          value: '{basename}'
+          label: '{primary}'
+          search: title
       - { name: speaker, label: Speaker (if not Graham Dow), type: string }
       - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
       - name: recordingUrl
@@ -120,7 +127,14 @@ content:
               value: '{basename}'
               label: '{primary}'
               search: title
-          - { name: location, label: Location (if known), type: string }
+          - name: location
+            label: Location (if known)
+            type: reference
+            options:
+              collection: locations
+              value: '{basename}'
+              label: '{primary}'
+              search: title
           - { name: speaker, label: Speaker (if not Graham Dow), type: string }
           - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
           - name: recordingUrl
@@ -178,3 +192,17 @@ content:
       fields: [title]
     fields:
       - { name: title, label: Topic name, type: string, required: true }
+
+  - name: locations
+    label: Locations
+    type: collection
+    path: src/content/locations
+    filename:
+      template: '{primary}.md'
+      field: false
+    create:
+      label: Add location
+    view:
+      fields: [title]
+    fields:
+      - { name: title, label: Location name, type: string, required: true }

@@ -5,7 +5,7 @@ date: "2011-07-03"
 year: 2011
 description: "In his struggle to believe what his fellow disciples said, Thomas did two very positive things and two negative things. Jesus challenges our willingness to believe."
 topic: "church-ministry"
-location: "Hereford cathedral"
+location: "hereford-cathedral"
 transcriptUrl: "https://www.dropbox.com/sh/nnccslw1l7lds6b/AACJQO6K2zkH3MpMCITP2e88a?dl=0"
 ---
 

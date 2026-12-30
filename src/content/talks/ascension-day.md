@@ -5,7 +5,7 @@ date: "2011-06-02"
 year: 2011
 description: "Beautiful art and buildings beckon us to worship God and to repentance"
 topic: "christian-year"
-location: "St. Peter’s Notting Hill"
+location: "st-peters-notting-hill"
 transcriptUrl: "https://www.dropbox.com/sh/m2j6am5x3c7hnrb/AAD5fPtSrSl4tiKmdzJEsHiZa?dl=0"
 ---
 

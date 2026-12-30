@@ -4,7 +4,7 @@ type: "Address"
 year: 2016
 description: "God created the heavens and the earth and they always belong together. The spiritual realm of heaven is always engaging with us; we are to learn to live in it, just as Jesus did. It is the realm of blessing, of new creation and of truth. To engage with the stream of blessing means positive thinking, agreeing fully with God's truth in scripture, thinking it and praying it. Not to do so gives the devil a foothold. Our healing grows as we embrace what God says about our identity, our security in his Kingdom, and our fruitfulness in his ministry."
 topic: "healing-and-deliverance"
-location: "The Harnhill Centre"
+location: "the-harnhill-centre"
 recordingUrl: "https://www.dropbox.com/sh/16amgyiu484q7pz/AAAiHQw3NCZiY70q8n8sdba0a?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/16amgyiu484q7pz/AAAiHQw3NCZiY70q8n8sdba0a?dl=0"
 durationMinutes: 64

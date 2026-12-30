@@ -11,7 +11,7 @@ talks:
     date: "2019-03-31"
     year: 2019
     description: "The Creeds are the ancient paths, agreed by all the major churches for 15 centuries. 'I believe', 'we believe', what does believing in Jesus mean for my life? How fully is Jesus God? The eternally generated Son, Jesus, is the complete and full expression of God, who is love, who both created everything and now sustains the whole universe."
-    location: "Romiley"
+    location: "romiley"
     recordingUrl: "https://www.dropbox.com/sh/4ihlu23roy1335o/AADgeeorMN3DprxEvvyuT176a?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/4ihlu23roy1335o/AADgeeorMN3DprxEvvyuT176a?dl=0"
     durationMinutes: 31
@@ -22,7 +22,7 @@ talks:
     date: "2019-04-07"
     year: 2019
     description: "God's daring plan to repossess our world in the face of human rebellion. Jesus came down from heaven (self-emptying) for us and our salvation. Through virgin conception and birth he took our full humanity (incarnate). He lived a fully human life, without sin, full of glory, to make God known and to bring us God's heavenly life. 'He took our humanity that we might share his divinity', Gregory of Nyssa."
-    location: "Romiley"
+    location: "romiley"
     recordingUrl: "https://www.dropbox.com/sh/8xqaua91fq4ybrs/AAAzpmTUyBY2BRDv4q2JA-Tra?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/8xqaua91fq4ybrs/AAAzpmTUyBY2BRDv4q2JA-Tra?dl=0"
     durationMinutes: 26
@@ -33,7 +33,7 @@ talks:
     date: "2019-04-14"
     year: 2019
     description: "Jesus was crucified for our sake.There are two important ancient traditions about how we are to see ourselves as sinners before God: a going astray (Irenaeus), or children of wrath (Augustine). Bible texts can support both views. To appreciate the love of God in sending Jesus to death we must see our position of no hope. Jesus was crucified in our place under Pontius Pilate. The Bible gives several illustrations to enable us to understand his death and be filled with gratitude."
-    location: "Romiley"
+    location: "romiley"
     recordingUrl: "https://www.dropbox.com/sh/d4393d6ymmed4un/AADaN3D9YcydRl1JS2prhYgMa?dl=0"
     transcriptUrl: "https://www.dropbox.com/sh/d4393d6ymmed4un/AADaN3D9YcydRl1JS2prhYgMa?dl=0"
     durationMinutes: 27

@@ -4,7 +4,7 @@ type: "Sermon"
 year: 2012
 description: "As our country no longer claims to be Christian, it is time to take stock: what do we believe and why? Confirmation service"
 topic: "christian-year"
-location: "St. Barnabas Bexhill"
+location: "st-barnabas-bexhill"
 transcriptUrl: "https://www.dropbox.com/sh/d9ijxnnbiqktthr/AAC-1l5wapnfEyh4yl8nKghFa?dl=0"
 ---
 

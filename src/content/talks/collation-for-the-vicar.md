@@ -5,7 +5,7 @@ date: "2020-10-19"
 year: 2020
 description: "for the Revd. Bruce Perrin\n\n'We do not lose heart'. Four reasons for not losing heart in our ministry"
 topic: "church-ministry"
-location: "Hollingworth and Tintwistle"
+location: "hollingworth-and-tintwistle"
 transcriptUrl: "https://www.dropbox.com/sh/kl3o2g5ao74v2cu/AACr6OZ6CDFHvmw_McDgEV8wa?dl=0"
 ---
 

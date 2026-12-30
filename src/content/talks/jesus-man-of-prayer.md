@@ -5,7 +5,7 @@ date: "2008-02-20"
 year: 2008
 description: "The sermon starts after 11 minutes and is followed by joining together in prayer"
 topic: "prayer-and-fasting"
-location: "Scotby"
+location: "scotby"
 recordingUrl: "https://www.dropbox.com/sh/fy1bkcwcgnl6gqa/AAA-h6i5FQfctL1aP2XovCeia?dl=0"
 durationMinutes: 40
 ---

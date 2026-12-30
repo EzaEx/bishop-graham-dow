@@ -4,7 +4,7 @@ type: "Address"
 year: 2013
 description: "St. Thomas Kendal 2013\n\nTo be aware of the heavenly realm all around us and how our choices connect us for blessing or for darkness. The biblical teaching about evil spirits. The New Testament view and our understanding today, Clues to discerning the presence of evil spirits; driving out evil. Causes for concern and professional issues."
 topic: "healing-and-deliverance"
-location: "St. Thomas Kendal"
+location: "st-thomas-kendal"
 recordingUrl: "https://www.dropbox.com/sh/kzngffxjmi1895e/AACqwitCH9a4-bv1syuwv64Ta?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/kzngffxjmi1895e/AACqwitCH9a4-bv1syuwv64Ta?dl=0"
 durationMinutes: 73

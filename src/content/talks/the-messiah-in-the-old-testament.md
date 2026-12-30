@@ -5,7 +5,7 @@ date: "2016-11-27"
 year: 2016
 description: "The Old Testament is Jesus' book. We love him; we love his book. It is a book waiting to see it all happen. Isaiah reveals the Messiah's coming as bringing great light, God's government, peace, justice and righteousness, forgiveness and tender care. Is this what we experience now?"
 topic: "christian-year"
-location: "Romiley"
+location: "romiley"
 recordingUrl: "https://www.dropbox.com/sh/7q7xbo8ddsdw4tq/AADQxIw-5BEE18etyFQ-7dmQa?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/7q7xbo8ddsdw4tq/AADQxIw-5BEE18etyFQ-7dmQa?dl=0"
 durationMinutes: 29

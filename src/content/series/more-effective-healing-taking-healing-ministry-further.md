@@ -11,7 +11,7 @@ talks:
     type: "Address"
     year: 2018
     description: "To realise our full potential with Jesus we must live fully in his truth: the truth of our almighty Father, the heavenly reality, our heavenly reality, the heavenly presence with us, and new creation. We must believe all his promises and fully take the authority to do what Jesus did: to destroy the works of the devil and to bring heaven's blessings to earth."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     durationMinutes: 53
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk5gwhi3>)\n\n**Original listing:** 4-1 Living in the Truth 53 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
   - id: "87efdb13-55d0-4a2d-8ae0-25b9aed51093"
@@ -19,7 +19,7 @@ talks:
     type: "Address"
     year: 2018
     description: "The ideal context for healing is worship. Churches must be aware of the power of the Spirit which alone accomplishes the works of God's Kingdom, the works of healing. The spiritual battles call for perseverance and the gifts of the Spirit. Simple patterns of healing prayer are explored."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     durationMinutes: 58
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk5ha2n1>)\n\n**Original listing:** 4-2 Proclaiming the Kingdom with Healing 58 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
   - id: "7d0ee909-18ad-4a57-94d9-d23f0827a2c2"
@@ -27,7 +27,7 @@ talks:
     type: "Address"
     year: 2018
     description: "Reading the gospels, it appears that the biggest single reason why people are not healed is because our faith is weak; so seeking that our faith grows is our top priority. The faith of the individual seeking healing and their supporters, the faith of the ministers, and the faith of the local community, are all important.The New Testament indicates significant steps to take if faith is to grow. Even little faith, Jesus says, is highly effective."
-    location: "St. Mary Magdalene Church, Ashton-on-Mersey"
+    location: "st-mary-magdalene-church-ashton-on-mersey"
     durationMinutes: 55
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk5hezgk>)\n\n**Original listing:** 4-3 Finding Great Faith 55 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
 ---

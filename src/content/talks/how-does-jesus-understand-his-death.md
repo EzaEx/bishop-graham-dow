@@ -5,7 +5,7 @@ date: "2011-03-28"
 year: 2011
 description: "How Jesus washing his disciples' feet offers seven ways in which, in the cross, Jesus shows his love for humanity.\n\nFor a similar but shorter Maundy Thursday sermon see The Church Year Sermons, Holy Week Sermons"
 topic: "christian-year"
-location: "Tonbridge"
+location: "tonbridge"
 recordingUrl: "https://www.dropbox.com/sh/bxnva2kz1mrn45m/AAB28WNdQIfSXHaul2xAHPNva?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/bxnva2kz1mrn45m/AAB28WNdQIfSXHaul2xAHPNva?dl=0"
 durationMinutes: 42

@@ -5,7 +5,7 @@ date: "2016-07-31"
 year: 2016
 description: "Crete was a difficult place and Paul left Titus there to sort out the church. He must deal firmly with rebellion, corruption of character and false teaching. If we know Jesus in a personal relationship, then we will take guard against these aspects of hollow religion however they flourish today."
 topic: "bible-teaching"
-location: "Romiley"
+location: "romiley"
 recordingUrl: "https://www.dropbox.com/sh/dyjaruxbd0be4vl/AACIZjCbBadRNbdNL-4bpnNEa?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/dyjaruxbd0be4vl/AACIZjCbBadRNbdNL-4bpnNEa?dl=0"
 durationMinutes: 30

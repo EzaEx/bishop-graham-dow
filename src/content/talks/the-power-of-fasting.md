@@ -5,7 +5,7 @@ date: "2018-03-25"
 year: 2018
 description: "If God puts it into our hearts to fast-what do we do? Fasting brings deliverance in a crisis; it aids intercession-for the sick and the nation; it releases spiritual gifts and a deeply satisfying life."
 topic: "prayer-and-fasting"
-location: "Romiley"
+location: "romiley"
 recordingUrl: "https://www.dropbox.com/sh/rxqla6bj7r9n1m1/AADIxedgFHQvhgWeGkeM17Cza?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/rxqla6bj7r9n1m1/AADIxedgFHQvhgWeGkeM17Cza?dl=0"
 durationMinutes: 28

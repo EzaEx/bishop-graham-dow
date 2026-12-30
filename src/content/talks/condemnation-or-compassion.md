@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2017-11-26"
 year: 2017
 topic: "molly-dow"
-location: "Romiley"
+location: "romiley"
 speaker: "Molly Dow"
 recordingUrl: "https://www.dropbox.com/sh/x4g6kn3qqxm4cvh/AAA800ByeYwv59HrbKpbFj2Oa?dl=0"
 durationMinutes: 20
