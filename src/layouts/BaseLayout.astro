@@ -24,6 +24,7 @@ const siteName = 'Bishop Graham Dow';
     <header class="site-header">
       <div class="wrap header-layout">
         <a class="wordmark" href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>
+          <span class="wordmark-cross" aria-hidden="true"></span>
           <span>{siteName}</span>
         </a>
         <nav class="desktop-nav" aria-label="Main navigation"><NavLinks /></nav>
