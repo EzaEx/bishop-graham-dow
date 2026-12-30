@@ -25,15 +25,15 @@ content:
       - { name: year, label: Year (if known), type: number }
       - { name: description, label: Short description, type: text }
       - { name: topic, label: Topic, type: string, required: true }
-      - { name: location, label: Location, type: string }
+      - { name: location, label: Location (if known), type: string }
       - { name: speaker, label: Speaker (if not Graham Dow), type: string }
-      - { name: durationMinutes, label: Duration in minutes, type: number }
+      - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
       - name: recordingUrl
-        label: Recording link
+        label: Recording link (if applicable)
         description: Paste the full URL of the recording, such as a Dropbox link.
         type: string
       - name: transcriptUrl
-        label: Transcript link
+        label: Transcript link (if applicable)
         description: Paste the full URL of the transcript, if available.
         type: string
       - { name: body, label: Full text (optional), type: rich-text }
@@ -86,15 +86,15 @@ content:
             label: Topic
             description: Leave blank to use the series topic.
             type: string
-          - { name: location, label: Location, type: string }
+          - { name: location, label: Location (if known), type: string }
           - { name: speaker, label: Speaker (if not Graham Dow), type: string }
-          - { name: durationMinutes, label: Duration in minutes, type: number }
+          - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
           - name: recordingUrl
-            label: Recording link
+            label: Recording link (if applicable)
             description: Paste the full URL of the recording, such as a Dropbox link.
             type: string
           - name: transcriptUrl
-            label: Transcript link
+            label: Transcript link (if applicable)
             description: Paste the full URL of the transcript, if available.
             type: string
           - { name: notes, label: Full text and archive notes, type: rich-text }
