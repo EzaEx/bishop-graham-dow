@@ -10,7 +10,7 @@ export const getStaticPaths = (async () => {
   const seriesById = new Map(allSeries.map((item) => [item.id, item]));
   return entries.map((entry) => {
     const { section, category } = entryLocation(entry);
-    const series = entry.collection === 'talks' && entry.data.seriesId
+    const series = entry.collection === 'seriesTalks'
       ? seriesById.get(entry.data.seriesId) : undefined;
     return { params: { section: section.slug, category: category.slug, id: entry.id }, props: { entry, section, category, series } };
   });
@@ -19,7 +19,8 @@ export const getStaticPaths = (async () => {
 const { entry, section, category, series } = Astro.props;
 const { Content } = await render(entry);
 const { title, description } = entry.data;
-const talk = entry.collection === 'talks' ? entry.data : undefined;
+const talk = entry.collection === 'written-works' ? undefined : entry.data;
+const seriesOrder = entry.collection === 'seriesTalks' ? entry.data.seriesOrder : undefined;
 const work = entry.collection === 'written-works' ? entry.data : undefined;
 const metadata = entryMetadata(entry);
 const crumbs = [{ title: section.title, href: `/${section.slug}/` }, { title: category.title, href: categoryPath(section, category) }];
@@ -33,7 +34,7 @@ const sameResource = recording && recording === transcript;
       {metadata.length > 0 && <p class="entry-meta">{metadata.join(' · ')}</p>}
       <h1>{title}</h1>
       {series && <p class="series-note">
-        {talk?.seriesOrder !== undefined && <>Part {talk.seriesOrder} of </>}
+        {seriesOrder !== undefined && <>Part {seriesOrder} of </>}
         <a href={seriesPath(series)}>{series.data.title}</a>
       </p>}
     </header>

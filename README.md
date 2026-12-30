@@ -25,24 +25,24 @@ npm run check   # Astro + TypeScript diagnostics and content schema validation
 npm run build   # Build static output into dist/
 ```
 
-The included `package-lock.json` is a **starter manifest only** because the scaffold was assembled in an environment without npm registry access. **The first `npm install` must populate the full dependency lockfile**. Commit the updated lockfile alongside the source files after it has installed successfully. Don't use `npm ci` until the lockfile is complete.
+Use `npm ci` to install the versions recorded in `package-lock.json`.
 
 The `typescript` dependency is intentionally on the supported TypeScript 6 line rather than TypeScript 7, because `@astrojs/check` 0.9.x does not support TypeScript 7 yet.
 
 ## Content records
 
-Each Markdown file is one record. The file's **basename** is its stable ID.
+Standalone talks, written works and series each have a Markdown file. Talks that belong to a series are stored as an ordered list inside that series file.
 
-- `src/content/talks/*.md` — sermons, addresses, meditations and other talks.
-- `src/content/series/*.md` — series descriptors.
+- `src/content/talks/*.md` — standalone sermons, addresses, meditations and other talks.
+- `src/content/series/*.md` — series details, shared resources and the ordered `talks` list.
 - `src/content/written-works/*.md` — articles, reviews, commendations and other written work.
 - `src/content.config.ts` — Astro's content collection schemas and validation.
 
 To add a manual example, create a uniquely named `.md` file in `src/content/talks/` with YAML front matter. Required talk fields are `title`, `type` and `topic`. `date`, `year` and all other fields are optional. Dates use `YYYY-MM-DD`; year can be used on its own when the exact date is unknown. Use one of `Sermon`, `Address`, `Meditation`, or `Other` for `type`.
 
-To associate a talk with a series, set `seriesId` to the **series file basename**, without `.md` (e.g. `joy-in-the-holy-spirit`). `seriesOrder` is an optional positive integer. Talk detail pages link to their series when the ID matches. Series pages display talks by `seriesOrder`.
+In Pages CMS, open **Talk Series**, select a series, then add or move talks in **Talks in this series**. Each row has its own title, type, metadata, Dropbox links and archive notes. The list sets the order on the site. A talk inherits the series topic when its own topic is blank.
 
-In addition to front matter, records may contain Markdown body text.
+Pages CMS generates a stable ID for each new series talk. The IDs of migrated talks are mapped to their existing public URL slugs in `src/content/series-talk-slugs.json`.
 
 ## Site structure
 
@@ -50,24 +50,14 @@ In addition to front matter, records may contain Markdown body text.
 - Written Works separates articles, reviews, commendations, and blessings and prayers.
 - Edit the starter Resources and About pages in `src/static-pages/`. Their navigation labels and original-site links are configured in `src/lib/archive.ts`. The homepage uses the portrait from the [original Wix homepage](https://www.bishopgrahamdow.com/).
 
-## Pages CMS preparation
+## Pages CMS
 
-`.pages.yml` describes form fields for editing the three collections. It uses a series reference selector and simple optional URL inputs for externally hosted media; it does not upload to Dropbox.
-
-The **hosted Pages CMS cannot be fully tested until this local repository is published to GitHub** and connected to Pages CMS. No GitHub account, repository, remote, authentication or Pages CMS service is created here.
+`.pages.yml` exposes **Standalone Talks**, **Talk Series** and **Written works**. Paste Dropbox links into the recording, transcript or shared resource fields. Each save updates the selected GitHub branch.
 
 ## Not implemented
 
-The Resources and About pages currently link to the original for their full material. Search, filtering, pagination, deployment, and the live Pages CMS connection are future work.
+The Resources and About pages currently link to the original for their full material. Search, filtering, pagination and deployment are future work.
 
 ## Git
 
-The included folder is a local Git repository if extracted with hidden files. There is no remote. If no Git identity is configured, the repository has no initial commit. After the first successful npm install, run:
-
-```bash
-git status
-git add .
-git commit -m "Initial Astro scaffold"
-```
-
-Only commit when your local Git identity is configured. Check `git remote -v` to confirm no remotes have been added.
+Pull the latest `main` before editing locally so the checkout includes changes saved through Pages CMS.

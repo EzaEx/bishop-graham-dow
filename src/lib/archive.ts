@@ -97,7 +97,7 @@ export const navigation = [
   { title: 'About', href: '/about/' },
 ];
 
-type TalkEntry = CollectionEntry<'talks'>;
+type TalkEntry = CollectionEntry<'talks'> | CollectionEntry<'seriesTalks'>;
 export type ArchiveEntry = TalkEntry | CollectionEntry<'written-works'>;
 type SeriesEntry = CollectionEntry<'series'>;
 
@@ -115,14 +115,15 @@ export function byNewest(a: ArchiveEntry | SeriesEntry, b: ArchiveEntry | Series
 }
 
 export function bySeriesOrder(a: TalkEntry, b: TalkEntry) {
-  return (a.data.seriesOrder ?? Infinity) - (b.data.seriesOrder ?? Infinity) || byNewest(a, b);
+  const order = (entry: TalkEntry) => entry.collection === 'seriesTalks' ? entry.data.seriesOrder : Infinity;
+  return order(a) - order(b) || byNewest(a, b);
 }
 
 export function groupTopicTalks(talks: TalkEntry[], allSeries: SeriesEntry[]) {
   const seriesById = new Map(allSeries.map((series) => [series.id, series]));
   const standalone: TalkEntry[] = [];
   const seriesGroups: { series: SeriesEntry; talks: TalkEntry[]; newest: number }[] = [];
-  const groupedTalks = Map.groupBy(talks, (talk) => talk.data.seriesId);
+  const groupedTalks = Map.groupBy(talks, (talk) => talk.collection === 'seriesTalks' ? talk.data.seriesId : undefined);
   for (const [seriesId, members] of groupedTalks) {
     const series = seriesId ? seriesById.get(seriesId) : undefined;
     if (series) {
@@ -142,9 +143,14 @@ export function entryLocation(entry: ArchiveEntry) {
   const slug = entry.collection === 'written-works' ? 'written-works'
     : entry.data.type === 'Sermon' ? 'sermons' : 'addresses';
   const section = sections.find((item) => item.slug === slug)!;
-  const category = section.categories.find((item) => entry.collection === 'written-works'
-    ? item.type === entry.data.type
-    : item.sourceTopic === entry.data.topic);
+  if (entry.collection === 'written-works') {
+    return { section, category: section.categories.find((item) => item.type === entry.data.type)! };
+  }
+  const topic = entry.data.topic;
+  const directMatch = section.categories.find((item) => item.sourceTopic === topic);
+  const correspondingTopic = sections.flatMap((item) => item.categories)
+    .find((item) => item.sourceTopic === topic || item.title === topic);
+  const category = directMatch ?? section.categories.find((item) => item.slug === correspondingTopic?.slug);
   return { section, category: category ?? { slug: 'other', title: 'Other Topics' } };
 }
 
@@ -162,8 +168,10 @@ export function seriesPath(entry: SeriesEntry) {
 }
 
 export async function getArchiveEntries(): Promise<ArchiveEntry[]> {
-  const [talks, works] = await Promise.all([getCollection('talks'), getCollection('written-works')]);
-  return [...talks, ...works].sort(byTitle);
+  const [talks, seriesTalks, works] = await Promise.all([
+    getCollection('talks'), getCollection('seriesTalks'), getCollection('written-works'),
+  ]);
+  return [...talks, ...seriesTalks, ...works].sort(byTitle);
 }
 
 export function sectionCategories(section: Section, entries: ArchiveEntry[]) {
@@ -186,7 +194,7 @@ export function dateLabel(date?: Date, year?: number) {
 
 export function entryMetadata(entry: ArchiveEntry) {
   const { type, date, year } = entry.data;
-  const talk = entry.collection === 'talks' ? entry.data : undefined;
+  const talk = entry.collection === 'written-works' ? undefined : entry.data;
   return [
     type === 'Other' ? undefined : type,
     dateLabel(date, year),

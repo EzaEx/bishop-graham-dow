@@ -1,6 +1,7 @@
 import { defineCollection } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
+import { seriesIdFromFile, seriesTalksLoader } from './loaders/series-talks';
 
 // Empty CMS form fields should behave like fields omitted from front matter.
 const emptyToUndefined = (value: unknown) =>
@@ -28,34 +29,51 @@ const optionalUrl = z.preprocess(
   z.url().optional(),
 );
 
+const talkFields = z.object({
+  title: z.string().trim().min(1),
+  type: z.enum(['Sermon', 'Address', 'Meditation', 'Other']),
+  date: optionalDate,
+  year: optionalYear,
+  description: optionalDescription,
+  location: z.string().optional(),
+  speaker: z.string().optional(),
+  durationMinutes: optionalPositiveInteger,
+  recordingUrl: optionalUrl,
+  transcriptUrl: optionalUrl,
+});
+
 const talks = defineCollection({
   loader: glob({ base: './src/content/talks', pattern: '**/*.md' }),
-  schema: z.object({
-    title: z.string().trim().min(1),
-    type: z.enum(['Sermon', 'Address', 'Meditation', 'Other']),
-    date: optionalDate,
-    year: optionalYear,
-    description: optionalDescription,
+  schema: talkFields.extend({ topic: z.string().trim().min(1) }),
+});
+
+const seriesTalks = defineCollection({
+  loader: seriesTalksLoader(),
+  schema: talkFields.extend({
+    memberId: z.uuidv4(),
     topic: z.string().trim().min(1),
-    location: z.string().optional(),
-    speaker: z.string().optional(),
-    durationMinutes: optionalPositiveInteger,
-    // File basename from src/content/series, selected with Pages CMS reference.
-    seriesId: z.string().optional(),
-    seriesOrder: optionalPositiveInteger,
-    recordingUrl: optionalUrl,
-    transcriptUrl: optionalUrl,
+    seriesId: z.string().min(1),
+    seriesOrder: z.number().int().positive(),
   }),
 });
 
 const series = defineCollection({
-  loader: glob({ base: './src/content/series', pattern: '**/*.md' }),
+  loader: glob({
+    base: './src/content/series',
+    pattern: '**/*.md',
+    generateId: ({ entry, data }) => seriesIdFromFile(entry, data.slug),
+  }),
   schema: z.object({
     title: z.string().trim().min(1),
     description: optionalDescription,
     topic: z.string().optional(),
     year: optionalYear,
     sharedResourceUrls: z.array(z.url()).optional(),
+    talks: z.array(talkFields.extend({
+      id: z.uuidv4(),
+      topic: z.string().optional(),
+      notes: z.string().optional(),
+    })).optional(),
   }),
 });
 
@@ -73,6 +91,7 @@ const writtenWorks = defineCollection({
 
 export const collections = {
   talks,
+  seriesTalks,
   series,
   'written-works': writtenWorks,
 };

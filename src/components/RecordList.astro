@@ -10,11 +10,11 @@ const { entries, showOrder = false } = Astro.props;
 ---
 <ul class="record-list">
   {entries.map((entry) => {
-    const talk = entry.collection === 'talks' ? entry.data : undefined;
+    const seriesOrder = entry.collection === 'seriesTalks' ? entry.data.seriesOrder : undefined;
     const metadata = entryMetadata(entry);
     return (
       <li>
-        {showOrder && talk?.seriesOrder !== undefined && <span class="record-order">Part {talk.seriesOrder}</span>}
+        {showOrder && seriesOrder !== undefined && <span class="record-order">Part {seriesOrder}</span>}
         <div>
           <a class="record-link" href={entryPath(entry)}>{entry.data.title}</a>
           {metadata.length > 0 && <p class="record-meta">{metadata.join(' · ')}</p>}

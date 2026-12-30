@@ -15,7 +15,7 @@ All 155 distinct Dropbox URLs in the migrated listings returned HTTP 200 to a HE
 
 ## Schema and Pages CMS
 
-Descriptions are optional in Astro and the CMS forms so a title-only listing can be represented as published. The other collection fields and basename references retain their existing shape.
+Descriptions are optional in Astro and the CMS forms so a title-only listing can be represented as published. The Pages CMS **Talk Series** tab stores 126 series talks as ordered rows inside 29 series files. The remaining 65 talks are edited in **Standalone Talks**. Existing talk URLs, notes, and shared series resources carry over.
 
 Individual talk durations are recorded in an optional `durationMinutes` field where the original listing gives a clear value. 137 talks have a duration. Series totals and offsets within a recording remain in the source notes.
 
