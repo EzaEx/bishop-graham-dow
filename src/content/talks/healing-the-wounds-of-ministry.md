@@ -2,7 +2,7 @@
 title: "Healing the Wounds of Ministry"
 type: "Address"
 year: 2012
-topic: "Healing & Deliverance Addresses"
+topic: "healing-and-deliverance"
 location: "New Wine Rural Conference"
 recordingUrl: "https://www.dropbox.com/sh/6kyzbcivxn1davz/AABQEHgaJpEKbhsVYEMpJBsha?dl=0"
 durationMinutes: 88

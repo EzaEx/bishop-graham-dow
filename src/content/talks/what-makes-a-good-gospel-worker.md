@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2018-11-18"
 year: 2018
 description: "If we want to be effective workers for the gospel we must learn from others. Paul shows us Timothy's outstanding pastoral concern for others, and he becomes a son to Paul. Epaphroditus is a courageous fellow-soldier who cares for the well-being of others. Paul himself is deeply concerned for his infant churches and fully appreciative of his fellow workers."
-topic: "Bible Teaching Sermons"
+topic: "bible-teaching"
 location: "Romiley"
 recordingUrl: "https://www.dropbox.com/sh/ke2aurctp4xrua6/AADikjhXR7SA1RSY9ICnczoPa?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/ke2aurctp4xrua6/AADikjhXR7SA1RSY9ICnczoPa?dl=0"

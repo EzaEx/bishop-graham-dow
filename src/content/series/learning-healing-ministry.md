@@ -2,7 +2,7 @@
 title: "Learning Healing Ministry"
 year: 2008
 description: "a weekend course in learning to pray for healing\n\nLed by Bishop Graham's team in Carlisle diocese, Penrith 2008\n\nThe course is in 5 parts and involves group sessions for prayer ministry. The teaching stands in its own right. Talks are by Bishop Graham unless otherwise stated. The course is available in a set of 3 CDs, see resource, CDs"
-topic: "Healing & Deliverance Addresses"
+topic: "healing-and-deliverance"
 sharedResourceUrls: ["https://www.dropbox.com/sh/v333hbqwftk5f6r/AADlaxDz5nsqdqWbbVYPfpAKa?dl=0"]
 sharedResourceScope: "Five recordings and a booklet for the whole series."
 talks:
@@ -11,7 +11,6 @@ talks:
     type: "Address"
     year: 2008
     description: "Health is complete well-being, wholeness, shalom, found only in Jesus. Jesus is willing to heal; he heals now giving authority and Holy Spirit power to his Church. Sickness is a mark of the enemy's kingdom. Every healing is a spiritual battle; Jesus' healing is a mark of the victory of the kingdom of God."
-    topic: "Healing & Deliverance Addresses"
     location: "Penrith"
     speaker: "Graham Dow"
     durationMinutes: 57
@@ -21,7 +20,6 @@ talks:
     type: "Address"
     year: 2008
     description: "Physical healing in Jesus' Name is new creation: Holy Spirit power transforms our bodies. Inner healing deals with emotional wounds and consequential sins. It breaks bondages ('soul ties') in relationships and heals our inner spirit."
-    topic: "Healing & Deliverance Addresses"
     location: "Penrith"
     speaker: "Graham Dow"
     durationMinutes: 62
@@ -31,7 +29,6 @@ talks:
     type: "Address"
     year: 2008
     description: "We do not heal; like midwives we watch God at work to heal, by his Spirit. We build a relationship in which we listen to the person and God. We lay on hands and pray; we pray asking, commanding, blessing or soaking prayers in Jesus' Name"
-    topic: "Healing & Deliverance Addresses"
     location: "Penrith"
     speaker: "Liz Currie"
     durationMinutes: 41
@@ -41,7 +38,6 @@ talks:
     type: "Address"
     year: 2008
     description: "A testimony from a Christian doctor indicating that there is no tension between the approaches of medicine and of prayer."
-    topic: "Healing & Deliverance Addresses"
     location: "Penrith"
     speaker: "Dr. Alison Fleetwood"
     durationMinutes: 32
@@ -51,7 +47,6 @@ talks:
     type: "Address"
     year: 2008
     description: "This is encouragement to those who have attended the course to continue to seize opportunities to pray for those who are sick, and to explore opportunities to share in a team who pray in the local church."
-    topic: "Healing & Deliverance Addresses"
     location: "Penrith"
     speaker: "Graham Dow"
     durationMinutes: 17

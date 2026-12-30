@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2017-10-22"
 year: 2017
 description: "The feeding of the 5000 is a sign that Jesus feeds us with the life of God. In a reference to sacramental communion he says that he gives us his flesh. But the Jews, the crowd and even his disciples don't get it. He asserts that he has come from heaven and will return to heaven. People today are offended by his exclusiveness and his challenge to our self-determination."
-topic: "Bible Teaching Sermons"
+topic: "bible-teaching"
 location: "Romiley"
 recordingUrl: "https://www.dropbox.com/sh/b59zm4w5zadsv1m/AAACHd6cq-Q-vD7a2Uq22NK_a?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/b59zm4w5zadsv1m/AAACHd6cq-Q-vD7a2Uq22NK_a?dl=0"

@@ -3,7 +3,7 @@ title: "Why Did Jesus Make Such an Impact?"
 type: "Sermon"
 year: 2008
 description: "It is founded on facts; its message is love; its morality is good; and it deals with our wrongdoing."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 transcriptUrl: "https://www.dropbox.com/sh/qgub3x36q223f84/AAC5aQF-NUemVRxSiVCYIZoMa?dl=0"
 ---
 

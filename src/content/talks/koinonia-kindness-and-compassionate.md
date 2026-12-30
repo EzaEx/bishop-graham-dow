@@ -3,7 +3,7 @@ title: "Koinonia –Kindness and Compassionate"
 type: "Sermon"
 date: "2019-08-25"
 year: 2019
-topic: "Molly Dow"
+topic: "molly-dow"
 location: "Romiley"
 speaker: "Molly Dow"
 recordingUrl: "https://www.dropbox.com/sh/7v3jto4ji0b0nyq/AABAlxa-ZZKugOF3mZD4szM0a?dl=0"

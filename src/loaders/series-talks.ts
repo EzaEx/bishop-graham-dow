@@ -36,7 +36,7 @@ export function seriesTalksLoader(): Loader {
             const raw = {
               ...fields,
               memberId,
-              topic: topic?.trim() || frontmatter.topic?.trim() || 'Other Topics',
+              topic: topic?.trim() || frontmatter.topic?.trim() || 'other',
               seriesId,
               seriesOrder: index + 1,
             };

@@ -4,7 +4,7 @@ type: "Address"
 date: "2016-04-25"
 year: 2016
 description: "address to a conference of rural ministers, Ely diocese 25.04.16\n\n'Every congregation needs a shepherd, but that shepherd doesn't have to be paid or ordained'.\n\nThe importance of the five foundational ministries for growth (Ephesians 4). The centrality of the pastoral ministry in rural areas. Developments in lay ministry, preaching and evangelism."
-topic: "Church Ministry Addresses"
+topic: "church-ministry"
 location: "Ely diocese"
 transcriptUrl: "https://www.dropbox.com/sh/id9xz641740lzlc/AADJVQ-I_77J46mSONvhbbxfa?dl=0"
 ---

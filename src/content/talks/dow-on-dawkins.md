@@ -3,7 +3,7 @@ title: "Dow on Dawkins"
 type: "Address"
 year: 2008
 description: "A refutation of Dawkins' arguments in The God Delusion. See also AAM1-1"
-topic: "Mission Addresses"
+topic: "mission"
 location: "Windermere"
 transcriptUrl: "https://www.dropbox.com/sh/w53c6joad6ptmub/AACisRcBW5Ya8NC9VaBU9c8Wa?dl=0"
 ---

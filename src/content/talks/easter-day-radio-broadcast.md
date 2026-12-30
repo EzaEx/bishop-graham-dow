@@ -2,7 +2,7 @@
 title: "Easter Day Radio broadcast"
 type: "Sermon"
 year: 2007
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 transcriptUrl: "https://www.dropbox.com/sh/frdwmkki0e8zwvw/AACH-88-KlHoce5nnACQTE5Ma?dl=0"
 ---
 

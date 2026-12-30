@@ -3,7 +3,7 @@ title: "Jesus is unique: only he has been raised from death"
 type: "Sermon"
 year: 2006
 description: "Only Jesus died for the sins of the world; only he has been given authority over all the world. Only Jesus gives us a personal relationship with God."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 transcriptUrl: "https://www.dropbox.com/sh/zotl5lq0nmof6sq/AAB5XJxdo6Fxj2mdPbrYVyXYa?dl=0"
 ---
 

@@ -4,7 +4,6 @@ export interface Category {
   slug: string;
   title: string;
   description?: string;
-  sourceTopic?: string;
   type?: CollectionEntry<'written-works'>['data']['type'];
   legacyPath?: string;
 }
@@ -22,7 +21,7 @@ const holySpirit = { slug: 'holy-spirit-and-renewal', title: 'Holy Spirit and Re
 const healing = { slug: 'healing-and-deliverance', title: 'Healing and Deliverance' };
 const prayer = { slug: 'prayer-and-fasting', title: 'Prayer and Fasting' };
 const ministry = { slug: 'church-ministry', title: 'Church Ministry' };
-const molly = { slug: 'molly-dow', title: 'Molly Dow', sourceTopic: 'Molly Dow' };
+const molly = { slug: 'molly-dow', title: 'Molly Dow' };
 
 export const sections: Section[] = [
   {
@@ -30,13 +29,13 @@ export const sections: Section[] = [
     title: 'Addresses',
     description: 'Teaching addresses and meditations, grouped by subject.',
     categories: [
-      { ...christianYear, sourceTopic: 'The Christian Year' },
-      { ...bibleTeaching, sourceTopic: 'Bible Teaching Addresses' },
-      { slug: 'mission', title: 'Mission', sourceTopic: 'Mission Addresses' },
-      { ...holySpirit, sourceTopic: 'Holy Spirit & Renewal Addresses' },
-      { ...healing, sourceTopic: 'Healing & Deliverance Addresses' },
-      { ...prayer, sourceTopic: 'Prayer & Fasting Addresses' },
-      { ...ministry, sourceTopic: 'Church Ministry Addresses' },
+      christianYear,
+      bibleTeaching,
+      { slug: 'mission', title: 'Mission' },
+      holySpirit,
+      healing,
+      prayer,
+      ministry,
       molly,
     ],
   },
@@ -45,12 +44,12 @@ export const sections: Section[] = [
     title: 'Sermons',
     description: 'Sermons from parish churches, cathedrals and special services.',
     categories: [
-      { ...christianYear, sourceTopic: 'The Christian Year Sermons' },
-      { ...bibleTeaching, sourceTopic: 'Bible Teaching Sermons' },
-      { ...holySpirit, sourceTopic: 'Holy Spirit & Renewal Sermons' },
-      { ...healing, sourceTopic: 'Healing & Deliverance Sermons' },
-      { ...prayer, sourceTopic: 'Prayer and Fasting Sermons' },
-      { ...ministry, sourceTopic: 'Church Ministry Sermons' },
+      christianYear,
+      bibleTeaching,
+      holySpirit,
+      healing,
+      prayer,
+      ministry,
       molly,
     ],
   },
@@ -97,7 +96,8 @@ export const navigation = [
   { title: 'About', href: '/about/' },
 ];
 
-type TalkEntry = CollectionEntry<'talks'> | CollectionEntry<'seriesTalks'>;
+type StoredTalk = CollectionEntry<'talks'> | CollectionEntry<'seriesTalks'>;
+type TalkEntry = StoredTalk & { topic: Category };
 export type ArchiveEntry = TalkEntry | CollectionEntry<'written-works'>;
 type SeriesEntry = CollectionEntry<'series'>;
 
@@ -146,12 +146,7 @@ export function entryLocation(entry: ArchiveEntry) {
   if (entry.collection === 'written-works') {
     return { section, category: section.categories.find((item) => item.type === entry.data.type)! };
   }
-  const topic = entry.data.topic;
-  const directMatch = section.categories.find((item) => item.sourceTopic === topic);
-  const correspondingTopic = sections.flatMap((item) => item.categories)
-    .find((item) => item.sourceTopic === topic || item.title === topic);
-  const category = directMatch ?? section.categories.find((item) => item.slug === correspondingTopic?.slug);
-  return { section, category: category ?? { slug: 'other', title: 'Other Topics' } };
+  return { section, category: entry.topic };
 }
 
 export function categoryPath(section: Section, category: Category) {
@@ -167,19 +162,30 @@ export function seriesPath(entry: SeriesEntry) {
   return `/series/${entry.id}/`;
 }
 
-export async function getArchiveEntries(): Promise<ArchiveEntry[]> {
-  const [talks, seriesTalks, works] = await Promise.all([
-    getCollection('talks'), getCollection('seriesTalks'), getCollection('written-works'),
+export async function getTalkEntries(): Promise<TalkEntry[]> {
+  const [standalone, seriesTalks, topics] = await Promise.all([
+    getCollection('talks'), getCollection('seriesTalks'), getCollection('topics'),
   ]);
-  return [...talks, ...seriesTalks, ...works].sort(byTitle);
+  const categories = new Map(topics.map((topic) => [topic.id, { slug: topic.id, title: topic.data.title }]));
+  const other = { slug: 'other', title: 'Other Topics' };
+  return [...standalone, ...seriesTalks].map((entry) => ({
+    ...entry,
+    topic: categories.get(entry.data.topic) ?? other,
+  }));
+}
+
+export async function getArchiveEntries(): Promise<ArchiveEntry[]> {
+  const [talks, works] = await Promise.all([getTalkEntries(), getCollection('written-works')]);
+  return [...talks, ...works].sort(byTitle);
 }
 
 export function sectionCategories(section: Section, entries: ArchiveEntry[]) {
-  const hasOther = entries.some((entry) => {
-    const location = entryLocation(entry);
-    return location.section.slug === section.slug && location.category.slug === 'other';
-  });
-  return hasOther ? [...section.categories, { slug: 'other', title: 'Other Topics' }] : section.categories;
+  const categories = new Map(section.categories.map((category) => [category.slug, category]));
+  for (const entry of entries) {
+    const { category } = entryLocation(entry);
+    categories.set(category.slug, category);
+  }
+  return [...categories.values()];
 }
 
 export function sourceSection(entry: ArchiveEntry) {

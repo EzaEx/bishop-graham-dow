@@ -3,7 +3,7 @@ title: "Confession"
 type: "Sermon"
 date: "2018-02-18"
 year: 2018
-topic: "Molly Dow"
+topic: "molly-dow"
 location: "Romiley"
 speaker: "Molly Dow"
 recordingUrl: "https://www.dropbox.com/sh/1rve09v2xgvadx0/AAB2JfsYdTVgYqxq3QgZMid4a?dl=0"

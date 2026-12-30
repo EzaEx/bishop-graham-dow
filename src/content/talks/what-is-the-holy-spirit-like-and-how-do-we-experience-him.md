@@ -3,7 +3,7 @@ title: "What is the Holy Spirit Like and How Do We Experience Him?"
 type: "Sermon"
 date: "2011-06-12"
 year: 2011
-topic: "Holy Spirit & Renewal Sermons"
+topic: "holy-spirit-and-renewal"
 location: "Rushden"
 transcriptUrl: "https://www.dropbox.com/sh/p3mj290atbxfvb3/AACWbc_xFhp8zZ7U6e689b9ba?dl=0"
 ---

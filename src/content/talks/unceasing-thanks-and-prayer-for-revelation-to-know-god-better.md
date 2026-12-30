@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2015-09-20"
 year: 2015
 description: "Paul waxes lyrical about our spiritual blessings and follows this by telling the Ephesian Christians how he is praying for them. First he gives unceasing thanksging for their faith; then he prays for divine revelation and enlightenment that they might know Christ better. They are to know the hope of their glorious inheritance, and experience the same power that raised Jesus from the dead."
-topic: "Prayer and Fasting Sermons"
+topic: "prayer-and-fasting"
 location: "Romiley"
 recordingUrl: "https://www.dropbox.com/sh/onxs9ib1fsnuay1/AAAc94yZHv1a7MpZwQNfTMOza?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/onxs9ib1fsnuay1/AAAc94yZHv1a7MpZwQNfTMOza?dl=0"

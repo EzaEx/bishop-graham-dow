@@ -26,7 +26,15 @@ content:
           format: yyyy-MM-dd
       - { name: year, label: Year (if known), type: number }
       - { name: description, label: Short description, type: text }
-      - { name: topic, label: Topic, type: string, required: true }
+      - name: topic
+        label: Topic
+        type: reference
+        required: true
+        options:
+          collection: topics
+          value: '{basename}'
+          label: '{primary}'
+          search: title
       - { name: location, label: Location (if known), type: string }
       - { name: speaker, label: Speaker (if not Graham Dow), type: string }
       - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
@@ -52,7 +60,14 @@ content:
     fields:
       - { name: title, label: Series title, type: string, required: true }
       - { name: description, label: Description, type: text }
-      - { name: topic, label: Topic, type: string }
+      - name: topic
+        label: Topic
+        type: reference
+        options:
+          collection: topics
+          value: '{basename}'
+          label: '{primary}'
+          search: title
       - { name: year, label: Year (if known), type: number }
       - name: sharedResourceUrls
         label: Shared resource links
@@ -98,8 +113,13 @@ content:
           - { name: description, label: Short description, type: text }
           - name: topic
             label: Topic
+            type: reference
             description: Leave blank to use the series topic.
-            type: string
+            options:
+              collection: topics
+              value: '{basename}'
+              label: '{primary}'
+              search: title
           - { name: location, label: Location (if known), type: string }
           - { name: speaker, label: Speaker (if not Graham Dow), type: string }
           - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
@@ -144,3 +164,17 @@ content:
         description: Paste a full URL to a PDF or other external document.
         type: string
       - { name: body, label: Full text (optional), type: rich-text, hidden: true, readonly: true }
+
+  - name: topics
+    label: Topics
+    type: collection
+    path: src/content/topics
+    filename:
+      template: '{primary}.md'
+      field: false
+    create:
+      label: Add topic
+    view:
+      fields: [title]
+    fields:
+      - { name: title, label: Topic name, type: string, required: true }

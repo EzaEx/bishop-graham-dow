@@ -2,7 +2,7 @@
 title: "Prayer for Inner Healing - a personal account"
 type: "Address"
 description: "Address at Stockport Christian Counselling AGM 2014\n\nA personal account of how God brought inner healing to me through Anne White's framework, and of the prayer ministry that I have since exercised. It is helpful to understand this in terms of emotional wounds and the healing of memories, sins in reaction to the wounds, damage to our spirits, and bondage in relationships ((some call this 'soul ties')"
-topic: "Healing & Deliverance Addresses"
+topic: "healing-and-deliverance"
 recordingUrl: "https://www.dropbox.com/sh/4ppc6u9iyu9z7gn/AABCnO0rx2tmeIGtvxfCTqOva?dl=0"
 durationMinutes: 63
 ---

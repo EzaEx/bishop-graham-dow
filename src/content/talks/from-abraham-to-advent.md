@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2019-12-01"
 year: 2019
 description: "God's amazing plan. His promise to Abraham that in his descendants all the nations of the world would be blessed. The outworking of the plan is traced through the Old Testament to the birth of Jesus, the Messiah, the first Advent. The Church takes up the promise and lives in expectation of Jesus' return, the second Advent, when the new creation will be fully realised on earth."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 location: "Romiley"
 recordingUrl: "https://www.dropbox.com/sh/r6uyd0alwpenrhn/AADD08-Xq8i1dVg4r5RGUdkfa?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/r6uyd0alwpenrhn/AADD08-Xq8i1dVg4r5RGUdkfa?dl=0"

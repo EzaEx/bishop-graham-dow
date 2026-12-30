@@ -2,7 +2,7 @@
 title: "Praying for Revival"
 year: 2007
 description: "A day course with 3 addresses to encourage prayer. The title of the Carlisle diocese project from 2002-2009 was 'From Survival to Revival'. The addresses were accompanied by\n\nopportunities to pray. The course is available in a set of 3 CDs, see Resources CDs."
-topic: "Prayer & Fasting Addresses"
+topic: "prayer-and-fasting"
 sharedResourceUrls: ["https://www.dropbox.com/sh/824gfj97u65qm15/AACaPpyUN3pkDXMUHxIRzUT7a?dl=0"]
 sharedResourceScope: "Recordings of all three addresses, plus the booklet for addresses 1 and 2a."
 talks:
@@ -11,7 +11,6 @@ talks:
     type: "Address"
     year: 2007
     description: "Why do we pray? How do we pray? The Father-child relationship and friendship with God. Revival is God's work; revival comes through the Church; revival is for the good of the community. The prayer of the Church in Acts; the prayer of Jesus for the Church."
-    topic: "Prayer & Fasting Addresses"
     durationMinutes: 54
     notes: "\n**Source:** [Prayer & Fasting Addresses](<https://www.bishopgrahamdow.com/prayer#comp-kkch47va>)\n\n**Original listing:** 1 The Power of Prayer to Change the World 54 mins.\n"
   - id: "b0291695-c2e5-41e8-a8ed-4f909e3358ea"
@@ -19,7 +18,6 @@ talks:
     type: "Address"
     year: 2007
     description: "The spiritual battle for God's beautiful rule on earth. Our spiritual authority: its basis and its use. The keys of the kingdom and praying as a royal priesthood. Growing our faith for more effective warfare."
-    topic: "Prayer & Fasting Addresses"
     durationMinutes: 60
     notes: "\n**Source:** [Prayer & Fasting Addresses](<https://www.bishopgrahamdow.com/prayer#comp-kkchaon2>)\n\n**Original listing:** 2a Taking Authority to Move Mountains 60 mins.\n"
   - id: "54ba10b8-71a2-40d2-9d8e-8257b409dd22"
@@ -27,7 +25,7 @@ talks:
     type: "Address"
     year: 2007
     description: "This is an alternative second address during the day conferences Praying for Revival. The title of the Carlisle diocese project from 2002-2009 was ‘From Survival to Revival’. The addresses were accompanied by opportunities to pray. This course is also available in a set of 3 CDs see Resources"
-    topic: "Molly Dow"
+    topic: "molly-dow"
     speaker: "Molly Dow"
     recordingUrl: "https://www.dropbox.com/s/plqvfyphf4l8aym/2b%20Praying%20in%20the%20Contemplative%20Way%20Molly%20Dow.m4a?dl=0"
     durationMinutes: 61

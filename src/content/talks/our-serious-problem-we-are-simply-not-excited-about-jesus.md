@@ -3,7 +3,7 @@ title: "Our serious problem: we are simply not excited about Jesus"
 type: "Sermon"
 year: 2007
 description: "The resurrection confirms that God has a plan to heal the world, that evil will not win and that God will judge evil and deal with it."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 transcriptUrl: "https://www.dropbox.com/sh/so94i98oau0h04u/AAAbOnkOx_meVr6Bw7hX3NYla?dl=0"
 ---
 

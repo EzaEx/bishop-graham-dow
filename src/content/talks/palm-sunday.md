@@ -3,7 +3,7 @@ title: "Palm Sunday"
 type: "Sermon"
 year: 2015
 description: "In the account by St. Mark four things stand out about Jesus the Messiah: he is the Suffering Christ (Messiah), the Humble King, the Divine Judge and the Holy Lord. To recover our excitement about Jesus we have to surrender fully to him as our personal Lord."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 location: "Deane, Bolton"
 recordingUrl: "https://www.dropbox.com/sh/nrstd7j6ujctedb/AAAQcE6kuXggiCBEmnoufr_ya?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/nrstd7j6ujctedb/AAAQcE6kuXggiCBEmnoufr_ya?dl=0"

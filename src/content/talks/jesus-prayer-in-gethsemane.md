@@ -3,7 +3,7 @@ title: "Jesus’ Prayer in Gethsemane"
 type: "Sermon"
 date: "2018-09-16"
 year: 2018
-topic: "Molly Dow"
+topic: "molly-dow"
 location: "Romiley"
 speaker: "Molly Dow"
 recordingUrl: "https://www.dropbox.com/sh/ewgab6h7cxm2moi/AADKgmscOmYt2cmNSsLAZbZXa?dl=0"

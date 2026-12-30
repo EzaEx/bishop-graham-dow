@@ -91,7 +91,13 @@ const writtenWorks = defineCollection({
   }),
 });
 
+const topics = defineCollection({
+  loader: glob({ base: './src/content/topics', pattern: '*.md' }),
+  schema: z.object({ title: z.string().trim().min(1) }),
+});
+
 export const collections = {
+  topics,
   talks,
   seriesTalks,
   series,

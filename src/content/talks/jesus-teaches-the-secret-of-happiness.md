@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2019-11-17"
 year: 2019
 description: "'Be happy, young man while you are young.' The sermon follows Pope Francis' book 'Happiness in This Life'. He explores the universal quest for happiness: it can oly be fulfilled by opening the door to Jesus. In the Sermon on the Mount, Jesus gives us 8 challenging ways to be happy, starting with those who know how spiritually poor they are, and in need of God."
-topic: "Bible Teaching Sermons"
+topic: "bible-teaching"
 location: "All Saints Marple"
 recordingUrl: "https://www.dropbox.com/sh/m3xoluiux91p3rc/AAAJODoejWnuIg2aK5gK8wGOa?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/m3xoluiux91p3rc/AAAJODoejWnuIg2aK5gK8wGOa?dl=0"

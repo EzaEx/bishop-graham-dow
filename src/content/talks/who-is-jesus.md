@@ -3,7 +3,7 @@ title: "Who is Jesus?"
 type: "Sermon"
 year: 2005
 description: "When God raised Jesus something happened which completely changed the world for good. God's new creation was born, the world of harmony and trust."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 transcriptUrl: "https://www.dropbox.com/sh/27ya6hzt01bog6u/AACLXM8n6FCKZpxJwt7ZAs7wa?dl=0"
 ---
 

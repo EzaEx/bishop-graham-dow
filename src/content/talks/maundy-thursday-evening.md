@@ -3,7 +3,7 @@ title: "Maundy Thursday evening"
 type: "Sermon"
 year: 2012
 description: "Six ways in which Jesus washing his disciples' feet indicates the love by which Jesus is washing us clean and making us the people God intends us to be"
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 location: "Bath Abbey"
 recordingUrl: "https://www.dropbox.com/sh/yrm2c3xsiyhzewn/AABufQtUXJJWAR9d4w6VVaC9a?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/yrm2c3xsiyhzewn/AABufQtUXJJWAR9d4w6VVaC9a?dl=0"

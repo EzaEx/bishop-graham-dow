@@ -2,7 +2,7 @@
 title: "Further Steps in Healing Ministry -Healing Master Class"
 year: 2014
 description: "a further three session course dealing with more complex aspects of prayer for healing\n\nLed by Bishop Graham and the Revd. Jane Beaumont at St. Mary Magdalene Church, Ashton-on-Mersey 2014. Some of the addresses have an accompanying booklet"
-topic: "Healing & Deliverance Addresses"
+topic: "healing-and-deliverance"
 sharedResourceUrls: ["https://www.dropbox.com/sh/efuma1rkz69ii16/AAC68zzL7b8QjYghx8BgY-2_a?dl=0", "https://www.dropbox.com/sh/9nz2855nv1k8cca/AAC9oeE7zU_VZhJovQ_n_vCja?dl=0"]
 sharedResourceScope: "Resource 1 covers talks 3-2a and 3-2b and includes a booklet for 3-2a. Resource 2 covers talks 3-3a and 3-3b and includes their accompanying booklet."
 talks:
@@ -11,7 +11,6 @@ talks:
     type: "Address"
     year: 2014
     description: "Bible teaching on the effect of serious sin on subsequent generations is born out by several illustrations. Blessings are central to God's purposes for those who obey him and we are called to share in his work of blessing. Far-reaching curses are the consequences of sin, and delivered by evil spirits. These curses will affect generations until the curses are broken by the victory of Jesus and through confession and repentance."
-    topic: "Healing & Deliverance Addresses"
     location: "St. Mary Magdalene Church, Ashton-on-Mersey"
     recordingUrl: "https://www.dropbox.com/sh/c26qpk3lg7l464t/AAAnu60MSwK9yRQ8vAtrNpsQa?dl=0"
     durationMinutes: 77
@@ -21,7 +20,6 @@ talks:
     type: "Address"
     year: 2014
     description: "In scripture, land is a central gift by God to his people. But it is not neutral: it is covenanted land such that God requires us to live on it in the way that pleases him. Serious sin pollutes the ground on which the sin occurs; it allows Satan to cause demonic spirits to reside on the land until the land is cleansed."
-    topic: "Healing & Deliverance Addresses"
     location: "St. Mary Magdalene Church, Ashton-on-Mersey"
     durationMinutes: 43
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iaqv4>)\n\n**Original listing:** 3-2a Healing the Land part 1 Land and It's Pollution 43 mins\n\n**Source section:** Healing Ministry Addresses -courses\n"
@@ -30,7 +28,6 @@ talks:
     type: "Address"
     year: 2014
     description: "From her extensive experience, Jane describes how to form the teams and how they might operate"
-    topic: "Healing & Deliverance Addresses"
     location: "St. Mary Magdalene Church, Ashton-on-Mersey"
     speaker: "Jane Beaumont"
     durationMinutes: 54
@@ -40,7 +37,6 @@ talks:
     type: "Address"
     year: 2014
     description: "We are all wounded at different points in life by what people say to us and do to us, and through circumstances."
-    topic: "Healing & Deliverance Addresses"
     location: "St. Mary Magdalene Church, Ashton-on-Mersey"
     durationMinutes: 26
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iqurq>)\n\n**Original listing:** 3-3a Healing of Memories part 1 Our Wounds 26 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
@@ -49,7 +45,6 @@ talks:
     type: "Address"
     year: 2014
     description: "Our reaction to the wounds is often fear; we also have aggressive and passive reactions. Entrenched sins create a broken spirit. Relationships contain elements of bondage. Jesus loves to heal by breaking bondages, forgiving sins, reviving our spirit and brining his presence into our memories."
-    topic: "Healing & Deliverance Addresses"
     location: "St. Mary Magdalene Church, Ashton-on-Mersey"
     durationMinutes: 70
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iqurq>)\n\n**Original listing:** 3-3b part 2 Our sins- reaction to the wounds, a broken spirit and bondage 70 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"

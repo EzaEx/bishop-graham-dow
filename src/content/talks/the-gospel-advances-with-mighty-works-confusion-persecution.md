@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2015-05-10"
 year: 2015
 description: "Queens Rd Baptist Ch. Coventry Acts 14.8-20\n\nPaul and Barnabas are thrown out of Antioch and come to Lystra. Miracles are normal. Paul sees that a man who was crippled from birth has the faith to be healed and is healed. We need to see and have faith to pray for healing. The apostles are thought to be gods, but Paul insists on the one God. Persecution still follows"
-topic: "Bible Teaching Sermons"
+topic: "bible-teaching"
 location: "Queens Rd Baptist Ch. Coventry"
 recordingUrl: "https://www.dropbox.com/sh/xq5c8zfqpwg05wr/AACRaqxhOI3rxpEBnXvVFx6-a?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/xq5c8zfqpwg05wr/AACRaqxhOI3rxpEBnXvVFx6-a?dl=0"

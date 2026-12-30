@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2012-02-21"
 year: 2012
 description: "Why is Jesus called the Lamb? Our eternal destiny is to live for ever in the light of God and the Lamb. He is the Conquering Lamb, the Saving Lamb and the Married Lamb."
-topic: "Bible Teaching Sermons"
+topic: "bible-teaching"
 location: "Romiley"
 recordingUrl: "https://www.dropbox.com/sh/l9benmb79aoxhji/AAAD7TYZzD8stCFr7V650xv2a?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/l9benmb79aoxhji/AAAD7TYZzD8stCFr7V650xv2a?dl=0"

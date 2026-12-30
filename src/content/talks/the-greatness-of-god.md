@@ -3,7 +3,7 @@ title: "The Greatness of God"
 type: "Sermon"
 date: "2015-08-02"
 year: 2015
-topic: "Molly Dow"
+topic: "molly-dow"
 location: "Romiley"
 speaker: "Molly Dow"
 recordingUrl: "https://www.dropbox.com/sh/047amws0wvkl2e6/AAA293pFHkjkDC89Wy2YJKJAa?dl=0"

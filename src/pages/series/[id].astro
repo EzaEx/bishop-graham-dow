@@ -1,25 +1,29 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { getCollection, getEntries } from 'astro:content';
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import RecordList from '../../components/RecordList.astro';
 import SeriesResources from '../../components/SeriesResources.astro';
-import { bySeriesOrder } from '../../lib/archive';
+import { bySeriesOrder, getTalkEntries } from '../../lib/archive';
 
 export const getStaticPaths = (async () => {
-  const [series, talks] = await Promise.all([getCollection('series'), getCollection('seriesTalks')]);
+  const [series, talks] = await Promise.all([getCollection('series'), getTalkEntries()]);
+  const standaloneById = new Map(talks.filter((talk) => talk.collection === 'talks').map((talk) => [talk.id, talk]));
   return series.map((entry) => ({
     params: { id: entry.id },
     props: {
       entry,
-      members: talks.filter((talk) => talk.data.seriesId === entry.id).sort(bySeriesOrder),
+      members: talks.filter((talk) => talk.collection === 'seriesTalks' && talk.data.seriesId === entry.id).sort(bySeriesOrder),
+      relatedTalks: (entry.data.relatedTalks ?? []).flatMap(({ id }) => {
+        const talk = standaloneById.get(id);
+        return talk ? [talk] : [];
+      }),
     },
   }));
 }) satisfies GetStaticPaths;
 
-const { entry, members } = Astro.props;
+const { entry, members, relatedTalks } = Astro.props;
 const { title, description, year } = entry.data;
-const relatedTalks = await getEntries(entry.data.relatedTalks ?? []);
 const crumbs = [{ title: 'Teaching Series', href: '/series/' }];
 ---
 <BaseLayout title={title} description={description} crumbs={crumbs}>

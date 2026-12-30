@@ -3,7 +3,7 @@ title: "Who Did Not Believe?"
 type: "Sermon"
 year: 2004
 description: "'These words seemed to them an idle tale and they did not believe them.' Jesus' resurrection tells us that evil cannot win; the earth will be saved and the way of peace is here."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 transcriptUrl: "https://www.dropbox.com/sh/4vuux5ejmcn688o/AADyO3b8NfsSueqsDOJECDNma?dl=0"
 ---
 

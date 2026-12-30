@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2017-10-01"
 year: 2017
 description: "for the Revd. David Bookless\n\n'I know the plans I have for you, ..to give you a future with hope. Seek the welfare of the city where I have sent you into exile' Jeremiah 29. v.11; v.7"
-topic: "Church Ministry Sermons"
+topic: "church-ministry"
 location: "St. John Southall"
 transcriptUrl: "https://www.dropbox.com/sh/ge63ya7l9wo3311/AAA96QyGM1LGqicALE5ljRm4a?dl=0"
 ---

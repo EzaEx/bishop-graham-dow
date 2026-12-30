@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2017-09-03"
 year: 2017
 description: "The midpoint of John's gospel, the Raising of Lazarus, is a focus in miniature of the whole gospel. Martha is challenged to see Jesus as the Resurrection and the Life and she confesses him to be The Messiah. From outside, Jesus comes into the most deathly of human experiences and transforms it with Life. And just as the Father sent Jesus, so Jesus sends us in the power of the Holy Spirit to take Life into the most challenging human situations."
-topic: "Bible Teaching Sermons"
+topic: "bible-teaching"
 location: "Romiley"
 recordingUrl: "https://www.dropbox.com/sh/nh67t6onpuk516p/AADCZ9wz_O72v7hwJrSDvwnUa?dl=0"
 transcriptUrl: "https://www.dropbox.com/sh/nh67t6onpuk516p/AADCZ9wz_O72v7hwJrSDvwnUa?dl=0"

@@ -3,7 +3,7 @@ title: "Is it True? Did God Raise Jesus Bodily From Being Dead?"
 type: "Sermon"
 year: 2009
 description: "The resurrection completely changes our attitude to death, to judgment and to the future."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 transcriptUrl: "https://www.dropbox.com/sh/487jwkxy6t3h2r6/AABh7hpdBhNLRo6WHrqQJtZqa?dl=0"
 ---
 

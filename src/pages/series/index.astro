@@ -3,14 +3,14 @@ import { getCollection } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { byNewest, seriesPath } from '../../lib/archive';
 
-const entries = (await getCollection('series')).sort(byNewest);
-const groups = Map.groupBy(entries, (entry) => entry.data.topic ?? 'Other series');
-const labels: Record<string, string> = {
-  'The Christian Year': 'The Christian Year Addresses',
-  'Healing & Deliverance Addresses': 'Healing and Deliverance Addresses',
-  'Holy Spirit & Renewal Addresses': 'Holy Spirit and Renewal Addresses',
-  'Prayer & Fasting Addresses': 'Prayer and Fasting Addresses',
-};
+const [entries, topics] = await Promise.all([getCollection('series'), getCollection('topics')]);
+const topicNames = new Map(topics.map((topic) => [topic.id, topic.data.title]));
+const groups = Map.groupBy(entries.sort(byNewest), (entry) => {
+  const title = topicNames.get(entry.data.topic ?? '');
+  if (!title) return 'Other series';
+  const firstTalk = entry.data.talks?.[0];
+  return firstTalk ? `${title} ${firstTalk.type === 'Sermon' ? 'Sermons' : 'Addresses'}` : title;
+});
 ---
 <BaseLayout title="Teaching Series" description="Browse courses and connected talks in the order they were given." crumbs={[]}>
   <div class="wrap page-body">
@@ -21,7 +21,7 @@ const labels: Record<string, string> = {
     <div class="series-grid">
       {[...groups].sort(([a], [b]) => a.localeCompare(b, 'en-GB')).map(([topic, items]) => (
         <section class="series-group">
-          <h2>{labels[topic] ?? topic}</h2>
+          <h2>{topic}</h2>
           <ul class="record-list">
             {items.map((entry) => <li><div>
               <a class="record-link" href={seriesPath(entry)}>{entry.data.title}</a>

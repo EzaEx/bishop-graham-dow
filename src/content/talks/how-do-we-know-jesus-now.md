@@ -4,7 +4,7 @@ type: "Sermon"
 date: "2021-04-10"
 year: 2021
 description: "Luke 24 13-35\n\nThis is a well-known story. Cleopas and his companion walk back from Jerusalem to Emmaus, 7 miles, on the evening of Easter Day. They are sad and disillusioned; the one they hoped was the Messiah, Jesus of Nazareth, has been crucified. As they walk, Jesus comes alongside them, but they do not recognise him. Luke has written this story to point clearly to how we are now to know Jesus as we can no longer see him physically. It is first to meet him as we search the scriptures; and second when he breaks bread in Holy Communion. Jesus wants us to know him and every time we experience the sense of his presence is precious."
-topic: "The Christian Year Sermons"
+topic: "christian-year"
 location: "St. Margaret Frizinghall"
 durationMinutes: 13
 ---
