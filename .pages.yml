@@ -6,6 +6,8 @@ content:
     type: collection
     path: src/content/talks
     filename: '{primary}.md'
+    view:
+      fields: [title, type, year]
     create:
       label: Add standalone talk
     fields:
@@ -43,6 +45,8 @@ content:
     type: collection
     path: src/content/series
     filename: '{primary}.md'
+    view:
+      fields: [title, year]
     create:
       label: Add series
     fields:
@@ -105,6 +109,8 @@ content:
     type: collection
     path: src/content/written-works
     filename: '{primary}.md'
+    view:
+      fields: [title, type, year]
     create:
       label: Add written work
     fields:
