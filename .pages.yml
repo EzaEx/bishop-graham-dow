@@ -43,7 +43,14 @@ content:
           value: '{basename}'
           label: '{primary}'
           search: title
-      - { name: speaker, label: Speaker (if not Graham Dow), type: string }
+      - name: speaker
+        label: Speaker (if not Graham Dow)
+        type: reference
+        options:
+          collection: speakers
+          value: '{basename}'
+          label: '{primary}'
+          search: title
       - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
       - name: recordingUrl
         label: Recording link (if applicable)
@@ -135,7 +142,14 @@ content:
               value: '{basename}'
               label: '{primary}'
               search: title
-          - { name: speaker, label: Speaker (if not Graham Dow), type: string }
+          - name: speaker
+            label: Speaker (if not Graham Dow)
+            type: reference
+            options:
+              collection: speakers
+              value: '{basename}'
+              label: '{primary}'
+              search: title
           - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
           - name: recordingUrl
             label: Recording link (if applicable)
@@ -206,3 +220,17 @@ content:
       fields: [title]
     fields:
       - { name: title, label: Location name, type: string, required: true }
+
+  - name: speakers
+    label: Speakers
+    type: collection
+    path: src/content/speakers
+    filename:
+      template: '{primary}.md'
+      field: false
+    create:
+      label: Add speaker
+    view:
+      fields: [title]
+    fields:
+      - { name: title, label: Speaker name, type: string, required: true }

@@ -29,7 +29,7 @@ talks:
     year: 2014
     description: "From her extensive experience, Jane describes how to form the teams and how they might operate"
     location: "st-mary-magdalene-church-ashton-on-mersey"
-    speaker: "Jane Beaumont"
+    speaker: "jane-beaumont"
     durationMinutes: 54
     notes: "\n**Source:** [Healing & Deliverance Addresses](<https://www.bishopgrahamdow.com/healing-and-deliverance#comp-kk4iaqv4>)\n\n**Original listing:** 3-2b Healing the Land part 2 Building Teams to Heal the Land Jane Beaumont 54 mins.\n\n**Source section:** Healing Ministry Addresses -courses\n"
   - id: "ddbbe4e0-bbe1-402d-8715-f9f08d8fac85"

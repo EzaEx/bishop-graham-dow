@@ -52,7 +52,7 @@ Pages CMS generates a stable ID for each new series talk. The IDs of migrated ta
 
 ## Pages CMS
 
-`.pages.yml` exposes **Standalone Talks**, **Talk Series**, **Written works**, **Topics** and **Locations**. Use **Topics → Add topic** to add a choice to both talk forms. Individual talks in a series inherit the series topic unless they have a topic of their own. Use **Locations → Add location** to add a choice to the optional location pickers. Paste Dropbox links into the recording, transcript or shared resource fields. Each save updates the selected GitHub branch. Imported legacy text is kept in the repository and hidden from the CMS forms and public pages.
+`.pages.yml` exposes **Standalone Talks**, **Talk Series**, **Written works**, **Topics**, **Locations** and **Speakers**. Use **Topics → Add topic** to add a choice to both talk forms. Individual talks in a series inherit the series topic unless they have a topic of their own. Use **Locations → Add location** or **Speakers → Add speaker** to add choices to the talk forms. A blank speaker credits Graham Dow. Paste Dropbox links into the recording, transcript or shared resource fields. Each save updates the selected GitHub branch. Imported legacy text is kept in the repository and hidden from the CMS forms and public pages.
 
 ## Not implemented
 

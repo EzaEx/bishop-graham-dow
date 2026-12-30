@@ -101,9 +101,15 @@ const locations = defineCollection({
   schema: z.object({ title: z.string().trim().min(1) }),
 });
 
+const speakers = defineCollection({
+  loader: glob({ base: './src/content/speakers', pattern: '*.md' }),
+  schema: z.object({ title: z.string().trim().min(1) }),
+});
+
 export const collections = {
   topics,
   locations,
+  speakers,
   talks,
   seriesTalks,
   series,
