@@ -1,0 +1,11 @@
+---
+interface Props {
+  variant: 'header' | 'page';
+}
+
+const { variant } = Astro.props;
+---
+<form class:list={['archive-search', `archive-search--${variant}`]} action="/search/" method="get" role="search" aria-label="Archive">
+  <input type="search" name="q" aria-label="Search the archive" placeholder="Search the archive" maxlength="120" required />
+  <button type="submit">Search</button>
+</form>

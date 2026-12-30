@@ -1,6 +1,7 @@
 ---
 import '../styles/global.css';
 import NavLinks from '../components/NavLinks.astro';
+import SearchForm from '../components/SearchForm.astro';
 
 interface Props {
   title: string;
@@ -10,6 +11,7 @@ interface Props {
 
 const { title, description, crumbs } = Astro.props;
 const siteName = 'Bishop Graham Dow';
+const isSearchPage = Astro.url.pathname.replace(/\/$/, '') === '/search';
 ---
 <!doctype html>
 <html lang="en-GB">
@@ -32,6 +34,7 @@ const siteName = 'Bishop Graham Dow';
           <summary>Menu</summary>
           <nav aria-label="Main navigation"><NavLinks /></nav>
         </details>
+        {!isSearchPage && <SearchForm variant="header" />}
       </div>
     </header>
     <main id="main-content" tabindex="-1">

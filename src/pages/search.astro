@@ -1,0 +1,67 @@
+---
+import SearchForm from '../components/SearchForm.astro';
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout title="Search the archive" crumbs={[]}>
+  <div class="wrap page-body reading-page">
+    <header class="page-heading">
+      <h1>Search the archive</h1>
+    </header>
+    <SearchForm variant="page" />
+    <section class="archive-results" aria-label="Search results">
+      <p id="archive-search-status" role="status">Search by title, speaker, topic, location, or year.</p>
+      <noscript><p>Search requires JavaScript. You can also <a href="/#archive">browse the archive</a>.</p></noscript>
+      <ul id="archive-search-results" class="record-list" hidden></ul>
+    </section>
+  </div>
+</BaseLayout>
+
+<script>
+  import { searchArchive, type SearchEntry } from '../lib/search';
+
+  function resultItem(entry: SearchEntry) {
+    const item = document.createElement('li');
+    const details = document.createElement('div');
+    const link = document.createElement('a');
+    link.className = 'record-link';
+    link.href = entry.href;
+    link.textContent = entry.title;
+    const metadata = document.createElement('p');
+    metadata.className = 'record-meta';
+    metadata.textContent = entry.metadata;
+    details.append(link, metadata);
+    item.append(details);
+    return item;
+  }
+
+  async function showResults() {
+    const input = document.querySelector<HTMLInputElement>('.archive-search--page input[name="q"]');
+    const status = document.getElementById('archive-search-status');
+    const list = document.getElementById('archive-search-results');
+    if (!input || !status || !list) return;
+
+    const query = (new URLSearchParams(window.location.search).get('q') ?? '').trim().slice(0, 120);
+    input.value = query;
+    if (!query) return;
+
+    status.textContent = 'Searching…';
+    try {
+      const response = await fetch('/search-index.json');
+      if (!response.ok) throw new Error('The search index could not be loaded.');
+      const entries = await response.json() as SearchEntry[];
+      const matches = searchArchive(entries, query);
+      if (matches.length === 0) {
+        status.textContent = `No results for “${query}”. Try a different word or a shorter phrase.`;
+        return;
+      }
+
+      status.textContent = `${matches.length} ${matches.length === 1 ? 'result' : 'results'} for “${query}”`;
+      list.replaceChildren(...matches.map(resultItem));
+      list.hidden = false;
+    } catch {
+      status.textContent = 'Search is unavailable right now. Reload the page to try again.';
+    }
+  }
+
+  void showResults();
+</script>
