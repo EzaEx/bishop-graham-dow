@@ -1,0 +1,25 @@
+---
+import { entryMetadata, entryPath, type ArchiveEntry } from '../lib/archive';
+
+interface Props {
+  entries: ArchiveEntry[];
+  showOrder?: boolean;
+}
+
+const { entries, showOrder = false } = Astro.props;
+---
+<ul class="record-list">
+  {entries.map((entry) => {
+    const talk = entry.collection === 'talks' ? entry.data : undefined;
+    const metadata = entryMetadata(entry);
+    return (
+      <li>
+        {showOrder && talk?.seriesOrder !== undefined && <span class="record-order">Part {talk.seriesOrder}</span>}
+        <div>
+          <a class="record-link" href={entryPath(entry)}>{entry.data.title}</a>
+          {metadata.length > 0 && <p class="record-meta">{metadata.join(' · ')}</p>}
+        </div>
+      </li>
+    );
+  })}
+</ul>

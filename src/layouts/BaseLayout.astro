@@ -1,0 +1,62 @@
+---
+import '../styles/global.css';
+import NavLinks from '../components/NavLinks.astro';
+
+interface Props {
+  title: string;
+  description?: string;
+  crumbs?: { title: string; href: string }[];
+}
+
+const { title, description, crumbs } = Astro.props;
+const siteName = 'Bishop Graham Dow';
+---
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title === siteName ? title : `${title} | ${siteName}`}</title>
+    {description && <meta name="description" content={description} />}
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <header class="site-header">
+      <div class="wrap header-layout">
+        <a class="wordmark" href="/" aria-current={Astro.url.pathname === '/' ? 'page' : undefined}>
+          <span>{siteName}</span>
+        </a>
+        <nav class="desktop-nav" aria-label="Main navigation"><NavLinks /></nav>
+        <details class="mobile-nav">
+          <summary>Menu</summary>
+          <nav aria-label="Main navigation"><NavLinks /></nav>
+        </details>
+      </div>
+    </header>
+    <main id="main-content" tabindex="-1">
+      {crumbs && (
+        <nav class="wrap breadcrumbs" aria-label="Breadcrumb">
+          <ol>
+            <li><a href="/">Home</a></li>
+            {crumbs.map((crumb) => <li><a href={crumb.href}>{crumb.title}</a></li>)}
+            <li aria-current="page">{title}</li>
+          </ol>
+        </nav>
+      )}
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="wrap footer-layout">
+        <div>
+          <a class="footer-brand" href="/">{siteName}</a>
+          <p>Christian teaching archive</p>
+        </div>
+        <nav aria-label="Footer">
+          <a href="/written-works/blessings-and-prayers/">Blessings and Prayers</a>
+          <a href="/about/molly-dow/">Molly Dow</a>
+          <a href="https://www.bishopgrahamdow.com/">Original website</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>

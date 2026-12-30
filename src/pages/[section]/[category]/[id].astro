@@ -1,0 +1,51 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import SeriesResources from '../../../components/SeriesResources.astro';
+import { categoryPath, entryLocation, entryMetadata, getArchiveEntries, seriesPath } from '../../../lib/archive';
+
+export const getStaticPaths = (async () => {
+  const [entries, allSeries] = await Promise.all([getArchiveEntries(), getCollection('series')]);
+  const seriesById = new Map(allSeries.map((item) => [item.id, item]));
+  return entries.map((entry) => {
+    const { section, category } = entryLocation(entry);
+    const series = entry.collection === 'talks' && entry.data.seriesId
+      ? seriesById.get(entry.data.seriesId) : undefined;
+    return { params: { section: section.slug, category: category.slug, id: entry.id }, props: { entry, section, category, series } };
+  });
+}) satisfies GetStaticPaths;
+
+const { entry, section, category, series } = Astro.props;
+const { Content } = await render(entry);
+const { title, description } = entry.data;
+const talk = entry.collection === 'talks' ? entry.data : undefined;
+const work = entry.collection === 'written-works' ? entry.data : undefined;
+const metadata = entryMetadata(entry);
+const crumbs = [{ title: section.title, href: `/${section.slug}/` }, { title: category.title, href: categoryPath(section, category) }];
+const recording = talk?.recordingUrl;
+const transcript = talk?.transcriptUrl;
+const sameResource = recording && recording === transcript;
+---
+<BaseLayout title={title} description={description} crumbs={crumbs}>
+  <article class="wrap page-body reading-page">
+    <header class="page-heading">
+      {metadata.length > 0 && <p class="entry-meta">{metadata.join(' · ')}</p>}
+      <h1>{title}</h1>
+      {series && <p class="series-note">
+        {talk?.seriesOrder !== undefined && <>Part {talk.seriesOrder} of </>}
+        <a href={seriesPath(series)}>{series.data.title}</a>
+      </p>}
+    </header>
+    {description && <p class="entry-description">{description}</p>}
+    {(recording || transcript || work?.documentUrl) && (
+      <div class="resource-links" aria-label="Entry resources">
+        {recording && <a class="button" href={recording}>{sameResource ? 'Open recording and text' : 'Open recording'} <span aria-hidden="true">↗</span></a>}
+        {transcript && !sameResource && <a class="button" href={transcript}>Read the text <span aria-hidden="true">↗</span></a>}
+        {work?.documentUrl && <a class="button" href={work.documentUrl}>Open document <span aria-hidden="true">↗</span></a>}
+      </div>
+    )}
+    {series && <SeriesResources series={series} />}
+    <div class="prose archive-prose"><Content /></div>
+  </article>
+</BaseLayout>

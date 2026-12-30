@@ -1,0 +1,31 @@
+---
+import type { GetStaticPaths } from 'astro';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import LinkTile from '../../components/LinkTile.astro';
+import { categoryPath, entryLocation, getArchiveEntries, sectionCategories, sections } from '../../lib/archive';
+
+export const getStaticPaths = (async () => {
+  const entries = await getArchiveEntries();
+  return sections.map((section) => {
+    const sectionEntries = entries.filter((entry) => entryLocation(entry).section.slug === section.slug);
+    const categories = sectionCategories(section, sectionEntries).map((category) => ({
+      ...category,
+      count: category.legacyPath ? undefined : sectionEntries.filter((entry) => entryLocation(entry).category.slug === category.slug).length,
+    }));
+    return { params: { section: section.slug }, props: { section, categories } };
+  });
+}) satisfies GetStaticPaths;
+
+const { section, categories } = Astro.props;
+---
+<BaseLayout title={section.title} description={section.description} crumbs={[]}>
+  <div class="wrap page-body">
+    <header class="page-heading">
+      <h1>{section.title}</h1>
+      <p>{section.description}</p>
+    </header>
+    <ul class="tile-grid section-tiles">
+      {categories.map((category) => <LinkTile href={categoryPath(section, category)} {...category} />)}
+    </ul>
+  </div>
+</BaseLayout>

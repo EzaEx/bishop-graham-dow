@@ -1,0 +1,20 @@
+---
+interface Props {
+  href: string;
+  title: string;
+  description?: string;
+  count?: number;
+}
+
+const { href, title, description, count } = Astro.props;
+---
+<li>
+  <a class="tile" href={href}>
+    <span class="tile-text">
+      <strong>{title}</strong>
+      {description && <span>{description}</span>}
+      {count !== undefined && <span class="tile-count">{count} {count === 1 ? 'entry' : 'entries'}</span>}
+    </span>
+    <span class="tile-arrow" aria-hidden="true">→</span>
+  </a>
+</li>

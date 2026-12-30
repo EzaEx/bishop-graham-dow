@@ -1,0 +1,96 @@
+# Pages CMS form configuration. Requires a GitHub repository to use the hosted editor.
+# All media URLs are external strings (e.g. Dropbox), not CMS file uploads.
+content:
+  - name: talks
+    label: Talks
+    type: collection
+    path: src/content/talks
+    filename: '{primary}.md'
+    create:
+      label: Add talk
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: type
+        label: Type of talk
+        type: select
+        required: true
+        options:
+          values: [Sermon, Address, Meditation, Other]
+      - name: date
+        label: Exact date (if known)
+        type: date
+        default: ''
+        options:
+          format: yyyy-MM-dd
+      - { name: year, label: Year (if known), type: number }
+      - { name: description, label: Short description, type: text }
+      - { name: topic, label: Topic, type: string, required: true }
+      - { name: location, label: Location, type: string }
+      - { name: speaker, label: Speaker, type: string }
+      - { name: durationMinutes, label: Duration in minutes, type: number }
+      - name: seriesId
+        label: Series (optional)
+        description: Choose a series from the Series collection, if applicable.
+        type: reference
+        options:
+          collection: series
+          value: '{basename}'
+          label: '{primary}'
+      - { name: seriesOrder, label: Order within series, type: number }
+      - name: recordingUrl
+        label: Recording link
+        description: Paste the full URL of the recording, such as a Dropbox link.
+        type: string
+      - name: transcriptUrl
+        label: Transcript link
+        description: Paste the full URL of the transcript, if available.
+        type: string
+      - { name: body, label: Full text (optional), type: rich-text }
+
+  - name: series
+    label: Series
+    type: collection
+    path: src/content/series
+    filename: '{primary}.md'
+    create:
+      label: Add series
+    fields:
+      - { name: title, label: Series title, type: string, required: true }
+      - { name: description, label: Description, type: text }
+      - { name: topic, label: Topic, type: string }
+      - { name: year, label: Year (if known), type: number }
+      - name: sharedResourceUrls
+        label: Shared resource links
+        description: Optional list of full URLs to resources shared by the whole series.
+        type: string
+        list: true
+      - { name: body, label: Full text (optional), type: rich-text }
+
+  - name: written-works
+    label: Written works
+    type: collection
+    path: src/content/written-works
+    filename: '{primary}.md'
+    create:
+      label: Add written work
+    fields:
+      - { name: title, label: Title, type: string, required: true }
+      - name: type
+        label: Type of written work
+        type: select
+        required: true
+        options:
+          values: [Article, Review, Commendation, Other]
+      - name: date
+        label: Exact date (if known)
+        type: date
+        default: ''
+        options:
+          format: yyyy-MM-dd
+      - { name: year, label: Year (if known), type: number }
+      - { name: description, label: Short description, type: text }
+      - name: documentUrl
+        label: Document link
+        description: Paste a full URL to a PDF or other external document.
+        type: string
+      - { name: body, label: Full text (optional), type: rich-text }

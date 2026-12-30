@@ -1,0 +1,9 @@
+---
+import { navigation } from '../lib/archive';
+const { pathname } = Astro.url;
+---
+<ul class="nav-links">
+  {navigation.map(({ title, href }) => (
+    <li><a href={href} aria-current={pathname === href ? 'page' : pathname.startsWith(href) ? 'location' : undefined}>{title}</a></li>
+  ))}
+</ul>

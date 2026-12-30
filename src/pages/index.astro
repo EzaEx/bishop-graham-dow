@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import LinkTile from '../components/LinkTile.astro';
+
+const archiveLinks = [
+  { href: '/addresses/', title: 'Addresses', description: 'Talks and meditations on scripture, mission, prayer and ministry.' },
+  { href: '/sermons/', title: 'Sermons', description: 'Preaching from parish churches, cathedrals and special services.' },
+  { href: '/series/', title: 'Teaching Series', description: 'Follow a course or a sequence of talks in order.' },
+  { href: '/written-works/', title: 'Written Works', description: 'Articles, reviews, commendations, blessings and prayers.' },
+];
+---
+<BaseLayout title="Bishop Graham Dow" description="An archive of Bishop Graham Dow’s Christian teaching, sermons, addresses and written works.">
+  <section class="hero">
+    <div class="wrap hero-layout">
+      <div class="hero-copy">
+        <p class="hero-label">Christian teaching archive</p>
+        <h1>Bishop<br />Graham Dow</h1>
+        <p class="hero-intro">Sermons, addresses and written works from a lifetime of Christian teaching.</p>
+        <div class="hero-links">
+          <a class="button button-light" href="#archive">Browse the archive</a>
+          <a class="hero-secondary" href="/about/">About Bishop Graham <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="/images/graham-dow.jpg" alt="Bishop Graham Dow" width="296" height="353" fetchpriority="high" />
+      </figure>
+    </div>
+  </section>
+  <section class="wrap home-section" id="archive" aria-labelledby="archive-heading">
+    <h2 id="archive-heading">Browse the archive</h2>
+    <ul class="tile-grid archive-tiles">
+      {archiveLinks.map((link) => <LinkTile {...link} />)}
+    </ul>
+  </section>
+  <section class="home-resources" aria-labelledby="resources-heading">
+    <div class="wrap home-section">
+      <h2 id="resources-heading">Resources and reading</h2>
+      <ul class="tile-grid">
+        <LinkTile href="/written-works/blessings-and-prayers/" title="Blessings and Prayers" description="Texts for personal prayer and use in church." />
+        <LinkTile href="/resources/" title="Books and Resources" description="Books, CDs, DVDs and photographs from the original site." />
+        <LinkTile href="/about/molly-dow/" title="Molly Dow" description="Browse Molly Dow’s sermons, meditations and addresses." />
+      </ul>
+    </div>
+  </section>
+</BaseLayout>

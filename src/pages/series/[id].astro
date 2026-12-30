@@ -1,0 +1,39 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import RecordList from '../../components/RecordList.astro';
+import SeriesResources from '../../components/SeriesResources.astro';
+import { bySeriesOrder } from '../../lib/archive';
+
+export const getStaticPaths = (async () => {
+  const [series, talks] = await Promise.all([getCollection('series'), getCollection('talks')]);
+  return series.map((entry) => ({
+    params: { id: entry.id },
+    props: {
+      entry,
+      members: talks.filter((talk) => talk.data.seriesId === entry.id).sort(bySeriesOrder),
+    },
+  }));
+}) satisfies GetStaticPaths;
+
+const { entry, members } = Astro.props;
+const { title, description, year } = entry.data;
+const { Content } = await render(entry);
+const crumbs = [{ title: 'Teaching Series', href: '/series/' }];
+---
+<BaseLayout title={title} description={description} crumbs={crumbs}>
+  <article class="wrap page-body reading-page">
+    <header class="page-heading">
+      {year && <p class="entry-meta">{year}</p>}
+      <h1>{title}</h1>
+    </header>
+    {description && <p class="entry-description">{description}</p>}
+    {members.length > 0 && <section class="records-section">
+      <h2>In this series</h2>
+      <RecordList entries={members} showOrder />
+    </section>}
+    <SeriesResources series={entry} />
+    <div class="prose archive-prose"><Content /></div>
+  </article>
+</BaseLayout>

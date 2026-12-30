@@ -1,0 +1,98 @@
+---
+import type { GetStaticPaths, MarkdownInstance } from 'astro';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import RecordList from '../../../components/RecordList.astro';
+import { byNewest, categoryPath, entryLocation, getArchiveEntries, groupTopicTalks, sectionCategories, sections, seriesPath, sourceSection } from '../../../lib/archive';
+
+export const getStaticPaths = (async () => {
+  const entries = await getArchiveEntries();
+  return sections.flatMap((section) => {
+    const sectionEntries = entries.filter((entry) => entryLocation(entry).section.slug === section.slug);
+    const categories = sectionCategories(section, sectionEntries);
+    return categories.map((category) => ({
+      params: { section: section.slug, category: category.slug },
+      props: { section, categories, category, entries: sectionEntries.filter((entry) => entryLocation(entry).category.slug === category.slug) },
+    }));
+  });
+}) satisfies GetStaticPaths;
+
+const { section, categories, category, entries } = Astro.props;
+const staticPages = import.meta.glob<MarkdownInstance<Record<string, never>>>('../../../static-pages/*/*.md', { eager: true });
+const StaticContent = staticPages[`../../../static-pages/${section.slug}/${category.slug}.md`]?.Content;
+const crumbs = [{ title: section.title, href: `/${section.slug}/` }];
+const preferredOrder = [
+  'Easter Day Articles', 'General Teaching Articles', 'Bible Teaching Articles', 'Healing Articles',
+  'Deliverance Articles', 'The Anglican Church in Angola', 'Holy Trinity Papers',
+  'Blessings', 'Litany Prayers', 'Prayers for Deliverance',
+];
+const talks = entries.filter((entry) => entry.collection === 'talks');
+const { standalone, seriesGroups } = groupTopicTalks(talks, talks.length ? await getCollection('series') : []);
+const writtenWorks = entries.filter((entry) => entry.collection === 'written-works');
+const groups = Map.groupBy(writtenWorks, (entry) => sourceSection(entry) ?? '');
+const groupOrder = (title: string) => {
+  const index = preferredOrder.indexOf(title);
+  return index < 0 ? preferredOrder.length : index;
+};
+const orderedGroups = [...groups].sort(([a], [b]) => groupOrder(a) - groupOrder(b) || a.localeCompare(b, 'en-GB'));
+---
+<BaseLayout title={category.title} description={category.description} crumbs={crumbs}>
+  <div class="wrap page-body">
+    <header class="page-heading">
+      <h1>{category.title}</h1>
+      {category.description && <p>{category.description}</p>}
+    </header>
+    <div class="with-sidebar">
+      <nav class="section-nav" aria-label={`Browse ${section.title}`}>
+        <h2>{section.title}</h2>
+        <ul>
+          {categories.map((item) => (
+            <li><a href={categoryPath(section, item)} aria-current={item.slug === category.slug ? 'page' : undefined}>{item.title}</a></li>
+          ))}
+        </ul>
+      </nav>
+      <div class="section-content">
+        {category.legacyPath ? (
+          <div class="static-content">
+            {StaticContent && <div class="prose"><StaticContent /></div>}
+            {section.slug === 'about' && category.slug === 'molly-dow' && (
+              <div class="related-links">
+                <a href="/addresses/molly-dow/">Molly Dow’s addresses <span aria-hidden="true">→</span></a>
+                <a href="/sermons/molly-dow/">Molly Dow’s sermons <span aria-hidden="true">→</span></a>
+              </div>
+            )}
+            <a class="button" href={`https://www.bishopgrahamdow.com/${category.legacyPath}`}>View {category.title} on the original site <span aria-hidden="true">↗</span></a>
+          </div>
+        ) : talks.length ? (
+          <>
+            {standalone.length > 0 && (
+              <section class="records-section">
+                <h2>Standalone {section.title.toLowerCase()}</h2>
+                <RecordList entries={standalone} />
+              </section>
+            )}
+            {seriesGroups.length > 0 && (
+              <section class="records-section">
+                <h2>Series</h2>
+                {seriesGroups.map(({ series, talks: members }) => (
+                  <section class="records-section">
+                    <h3><a href={seriesPath(series)}>{series.data.title}</a></h3>
+                    {series.data.year && <p class="series-list-year">{series.data.year}</p>}
+                    <RecordList entries={members} showOrder />
+                  </section>
+                ))}
+              </section>
+            )}
+          </>
+        ) : orderedGroups.length ? (
+          orderedGroups.map(([name, records]) => (
+            <section class="records-section">
+              {name && name !== category.title && <h2>{name}</h2>}
+              <RecordList entries={records.sort(byNewest)} />
+            </section>
+          ))
+        ) : <p>There are no entries in this section yet.</p>}
+      </div>
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,31 @@
+---
+import type { CollectionEntry } from 'astro:content';
+
+interface Props {
+  series: CollectionEntry<'series'>;
+}
+
+const { series } = Astro.props;
+const urls = series.data.sharedResourceUrls ?? [];
+const notes = new Map<string, string>();
+for (const line of series.body?.split('\n') ?? []) {
+  // Archive links may include a note after the Markdown link.
+  const match = line.match(/^\[[^\]]+\]\(<?([^>\s)]+)>?\)[ \t]+(.+)$/);
+  if (match) notes.set(match[1], match[2]);
+}
+const scope = series.body?.match(/^\*\*Resource scope:\*\*[ \t]*(.+)$/m)?.[1];
+---
+{urls.length > 0 && (
+  <section class="series-resources">
+    <h2>Shared series resources</h2>
+    <ul class="shared-links">
+      {urls.map((url, index) => (
+        <li>
+          <a href={url}>Open shared resource{urls.length > 1 && ` ${index + 1}`} <span aria-hidden="true">↗</span></a>
+          {notes.has(url) && <p class="shared-resource-note">{notes.get(url)}</p>}
+        </li>
+      ))}
+    </ul>
+    {scope && <p class="shared-resource-note"><strong>Resource scope.</strong> {scope}</p>}
+  </section>
+)}
