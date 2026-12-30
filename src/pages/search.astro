@@ -1,5 +1,4 @@
 ---
-import SearchForm from '../components/SearchForm.astro';
 import BaseLayout from '../layouts/BaseLayout.astro';
 ---
 <BaseLayout title="Search the archive" crumbs={[]}>
@@ -7,7 +6,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <header class="page-heading">
       <h1>Search the archive</h1>
     </header>
-    <SearchForm variant="page" />
+    <form class="archive-search" action="/search/" method="get" role="search" aria-label="Archive">
+      <input id="archive-search-query" type="search" name="q" aria-label="Search the archive" placeholder="Search the archive" maxlength="120" required />
+      <button type="submit">Search</button>
+    </form>
     <section class="archive-results" aria-label="Search results">
       <p id="archive-search-status" role="status">Search by title, speaker, topic, location, or year.</p>
       <noscript><p>Search requires JavaScript. You can also <a href="/#archive">browse the archive</a>.</p></noscript>
@@ -35,7 +37,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   }
 
   async function showResults() {
-    const input = document.querySelector<HTMLInputElement>('.archive-search--page input[name="q"]');
+    const input = document.querySelector<HTMLInputElement>('#archive-search-query');
     const status = document.getElementById('archive-search-status');
     const list = document.getElementById('archive-search-results');
     if (!input || !status || !list) return;
