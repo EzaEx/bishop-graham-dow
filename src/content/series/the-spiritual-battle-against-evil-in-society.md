@@ -4,6 +4,7 @@ year: 1980
 description: "Five consecutive Bible addresses on Revelation chapters 12-22. North Foreland Lodge teaching week 1980. This set of addresses is available in a set of 5 CDs, see Resources, CDs\n\nIn visions to the apostle John, and in the context of the Roman Empire persecuting the Christian Church, these addresses seek to show how Satan puts his power on earthly institutions. That power is legitimised by an ideology hostile to the rule of Christ."
 topic: "Bible Teaching Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/m6iqmmpqilom7mo/AABZ1dugRZ2dq6wamUMi1CFNa?dl=0"]
+sharedResourceScope: "Five recordings and a booklet for the whole series."
 talks:
   - id: "34f14b20-6608-407d-b0ae-69a281944612"
     title: "Satan Aims to Rule"

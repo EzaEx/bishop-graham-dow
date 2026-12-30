@@ -16,7 +16,7 @@ export function seriesIdFromFile(entry: string, slug?: unknown) {
 export function seriesTalksLoader(): Loader {
   return {
     name: 'series-talks',
-    async load({ config, store, parseData, renderMarkdown, generateDigest, watcher, logger }) {
+    async load({ config, store, parseData, generateDigest, watcher, logger }) {
       const directory = new URL('content/series/', config.srcDir);
       const directoryPath = fileURLToPath(directory);
       const rootPath = fileURLToPath(config.root);
@@ -30,7 +30,7 @@ export function seriesTalksLoader(): Loader {
           const members = (frontmatter.talks ?? []) as NestedTalk[];
           const filePath = relative(rootPath, fileURLToPath(fileURL));
           for (const [index, member] of members.entries()) {
-            const { id: memberId, notes: body = '', topic, ...fields } = member;
+            const { id: memberId, notes: _archiveNotes, topic, ...fields } = member;
             const id = slugsById.get(memberId) ?? memberId;
             if (entries.has(id)) throw new Error(`Duplicate series talk ID "${id}" in ${filePath}.`);
             const raw = {
@@ -40,7 +40,7 @@ export function seriesTalksLoader(): Loader {
               seriesId,
               seriesOrder: index + 1,
             };
-            const digest = generateDigest({ raw, body, filePath });
+            const digest = generateDigest({ raw, filePath });
             const previous = store.get(id);
             if (previous?.digest === digest) {
               entries.set(id, previous);
@@ -48,8 +48,7 @@ export function seriesTalksLoader(): Loader {
             }
 
             const data = await parseData({ id, data: raw, filePath });
-            const rendered = await renderMarkdown(body, { fileURL });
-            entries.set(id, { id, data, body, filePath, digest, rendered, assetImports: rendered.metadata?.imagePaths });
+            entries.set(id, { id, data, filePath, digest });
           }
         }
 

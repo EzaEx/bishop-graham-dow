@@ -4,6 +4,7 @@ year: 2008
 description: "Carlisle diocese teaching days 2008\n\nA day course with three addresses setting out God's great plan to save and heal the world\n\nThe course is available in a set of 3 CDs , see resource, CDs"
 topic: "Mission Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/l4vhravwudykv6c/AACql-tNGxTWLcRzvZk2aUtGa?dl=0"]
+sharedResourceScope: "Three recordings and a booklet for the whole series."
 talks:
   - id: "88e574fd-e5f7-4757-a43e-66080147c7de"
     title: "Believing in God"

@@ -114,7 +114,6 @@ h2 { font-size: clamp(1.8rem, 3.25vw, 2.85rem); letter-spacing: -.025em; }
 .static-content .button { margin-top: 1.2rem; }
 .prose { max-width: 46rem; overflow-wrap: anywhere; }
 .prose > * + * { margin-top: .8rem; }
-.archive-prose { border-top: 1px solid var(--line); padding-top: 1.25rem; }
 .series-resources { margin: 1.8rem 0; }
 .shared-links { padding-left: 1.2rem; margin: 0; }
 .shared-links li + li { margin-top: .6rem; }

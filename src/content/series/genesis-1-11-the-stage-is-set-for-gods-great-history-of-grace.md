@@ -4,6 +4,7 @@ year: 1981
 description: "seven consecutive Bible studies at North Foreland Lodge July 1981\n\nPlaced at the start of scripture by ancient Jewish teachers, these vital chapters reveal the roots of human sin and its evil consequences. They give us a basis of understanding from God about his intentions for the world he created and human beings in particular.\n\nThese talks were recorded 40 years ago when not all the language was gender inclusive. Talks 1 and 2 did not record well and have been re-recorded in a shorter form in Holy Trinity Church, Coventry. Talks 3 to 7 are the original talks."
 topic: "Bible Teaching Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/2mjz46501ep2bkq/AACW8EULGXMZsDxRtHFCn4l7a?dl=0"]
+sharedResourceScope: "Two booklets for the seven addresses."
 talks:
   - id: "43a315ea-47c5-4f0c-9977-e91eb6506952"
     title: "God at the Centre of it All - Creation Order"

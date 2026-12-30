@@ -40,7 +40,7 @@ Standalone talks, written works and series each have a Markdown file. Talks that
 
 To add a manual example, create a uniquely named `.md` file in `src/content/talks/` with YAML front matter. Required talk fields are `title`, `type` and `topic`. `date`, `year` and all other fields are optional. Dates use `YYYY-MM-DD`; year can be used on its own when the exact date is unknown. Use one of `Sermon`, `Address`, `Meditation`, or `Other` for `type`.
 
-In Pages CMS, open **Talk Series**, select a series, then add or move talks in **Talks in this series**. Each row has its own title, type, metadata, Dropbox links and archive notes. The list sets the order on the site. A talk inherits the series topic when its own topic is blank.
+In Pages CMS, open **Talk Series**, select a series, then add or move talks in **Talks in this series**. Each row has its own title, type, metadata and Dropbox links. The list sets the order on the site. A talk inherits the series topic when its own topic is blank.
 
 Pages CMS generates a stable ID for each new series talk. The IDs of migrated talks are mapped to their existing public URL slugs in `src/content/series-talk-slugs.json`.
 
@@ -52,7 +52,7 @@ Pages CMS generates a stable ID for each new series talk. The IDs of migrated ta
 
 ## Pages CMS
 
-`.pages.yml` exposes **Standalone Talks**, **Talk Series** and **Written works**. Paste Dropbox links into the recording, transcript or shared resource fields. Each save updates the selected GitHub branch.
+`.pages.yml` exposes **Standalone Talks**, **Talk Series** and **Written works**. Paste Dropbox links into the recording, transcript or shared resource fields. Each save updates the selected GitHub branch. Imported legacy text is kept in the repository and hidden from the CMS forms and public pages.
 
 ## Not implemented
 

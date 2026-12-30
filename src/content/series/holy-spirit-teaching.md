@@ -4,6 +4,7 @@ year: 2006
 description: "A day course with 3 addresses showing the wonderful scope of the Holy Spirit's work\n\nThe course is also available in a set of 3 CDs, see Resources, CDs"
 topic: "Holy Spirit & Renewal Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/qb0tksfwzuetuag/AACLGwtuTyCe_Cg9wIavzJiKa?dl=0"]
+sharedResourceScope: "Three recordings and the accompanying booklet."
 talks:
   - id: "4ed335ed-53e2-4602-bbd7-a8c30323ae90"
     title: "The Spirit and His Power"

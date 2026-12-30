@@ -3,6 +3,7 @@ title: "Three Sermons on the Creeds"
 year: 2019
 description: "the Jesus section of the Apostles and Nicene Creeds\n\nTo download a comparison of the Creeds go to 1-1 below\n\nFor a sermon by Molly Dow on God our Father go to the website section More-MOLLY"
 topic: "Bible Teaching Sermons"
+relatedTalks: ["god-the-father"]
 talks:
   - id: "88511e18-c4aa-415e-a9d1-8d0054b8862c"
     title: "How Big is My Vision of Jesus?"

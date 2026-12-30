@@ -4,6 +4,7 @@ year: 2014
 description: "a further three session course dealing with more complex aspects of prayer for healing\n\nLed by Bishop Graham and the Revd. Jane Beaumont at St. Mary Magdalene Church, Ashton-on-Mersey 2014. Some of the addresses have an accompanying booklet"
 topic: "Healing & Deliverance Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/efuma1rkz69ii16/AAC68zzL7b8QjYghx8BgY-2_a?dl=0", "https://www.dropbox.com/sh/9nz2855nv1k8cca/AAC9oeE7zU_VZhJovQ_n_vCja?dl=0"]
+sharedResourceScope: "Resource 1 covers talks 3-2a and 3-2b and includes a booklet for 3-2a. Resource 2 covers talks 3-3a and 3-3b and includes their accompanying booklet."
 talks:
   - id: "1a869154-61a0-4f98-b674-f6ad352c9a04"
     title: "Dealing With Generational Sin"

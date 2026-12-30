@@ -4,6 +4,7 @@ year: 2007
 description: "A day course with 3 addresses to encourage prayer. The title of the Carlisle diocese project from 2002-2009 was 'From Survival to Revival'. The addresses were accompanied by\n\nopportunities to pray. The course is available in a set of 3 CDs, see Resources CDs."
 topic: "Prayer & Fasting Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/824gfj97u65qm15/AACaPpyUN3pkDXMUHxIRzUT7a?dl=0"]
+sharedResourceScope: "Recordings of all three addresses, plus the booklet for addresses 1 and 2a."
 talks:
   - id: "ddea5249-6fe1-43ac-a173-06e82c02045b"
     title: "The Power of Prayer to Change the World"

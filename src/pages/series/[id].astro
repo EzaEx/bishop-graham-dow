@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { getCollection, render } from 'astro:content';
+import { getCollection, getEntries } from 'astro:content';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import RecordList from '../../components/RecordList.astro';
 import SeriesResources from '../../components/SeriesResources.astro';
@@ -19,7 +19,7 @@ export const getStaticPaths = (async () => {
 
 const { entry, members } = Astro.props;
 const { title, description, year } = entry.data;
-const { Content } = await render(entry);
+const relatedTalks = await getEntries(entry.data.relatedTalks ?? []);
 const crumbs = [{ title: 'Teaching Series', href: '/series/' }];
 ---
 <BaseLayout title={title} description={description} crumbs={crumbs}>
@@ -34,6 +34,9 @@ const crumbs = [{ title: 'Teaching Series', href: '/series/' }];
       <RecordList entries={members} showOrder />
     </section>}
     <SeriesResources series={entry} />
-    <div class="prose archive-prose"><Content /></div>
+    {relatedTalks.length > 0 && <section class="records-section">
+      <h2>Related talks</h2>
+      <RecordList entries={relatedTalks} />
+    </section>}
   </article>
 </BaseLayout>

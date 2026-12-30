@@ -38,7 +38,7 @@ content:
         label: Transcript link (if applicable)
         description: Paste the full URL of the transcript, if available.
         type: string
-      - { name: body, label: Full text (optional), type: rich-text }
+      - { name: body, label: Full text (optional), type: rich-text, hidden: true, readonly: true }
 
   - name: series
     label: Talk Series
@@ -59,6 +59,16 @@ content:
         description: Optional list of full URLs to resources shared by the whole series.
         type: string
         list: true
+      - { name: sharedResourceScope, label: Shared resource notes (if applicable), type: text }
+      - name: relatedTalks
+        label: Related standalone talks
+        type: reference
+        hidden: true
+        options:
+          collection: talks
+          multiple: true
+          value: '{basename}'
+          label: '{primary}'
       - name: talks
         label: Talks in this series
         description: Add talks here and arrange them in the order they should appear on the site.
@@ -101,8 +111,8 @@ content:
             label: Transcript link (if applicable)
             description: Paste the full URL of the transcript, if available.
             type: string
-          - { name: notes, label: Full text and archive notes, type: rich-text }
-      - { name: body, label: Full text (optional), type: rich-text }
+          - { name: notes, label: Full text and archive notes, type: rich-text, hidden: true, readonly: true }
+      - { name: body, label: Full text (optional), type: rich-text, hidden: true, readonly: true }
 
   - name: written-works
     label: Written works
@@ -133,4 +143,4 @@ content:
         label: Document link
         description: Paste a full URL to a PDF or other external document.
         type: string
-      - { name: body, label: Full text (optional), type: rich-text }
+      - { name: body, label: Full text (optional), type: rich-text, hidden: true, readonly: true }

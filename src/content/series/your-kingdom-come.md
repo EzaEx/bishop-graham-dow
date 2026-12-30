@@ -4,6 +4,7 @@ year: 2012
 description: "a weekend of teaching on healing with four addresses and two sermons\n\nThe weekend is led by Bishop Graham at Greyfriars Church, Reading; February 4-6 2012\n\nSermons preached on healing during the weekend can be found under Healing and Deliverance Sermons"
 topic: "Healing & Deliverance Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/a86b9e5zaf2gi5d/AACzC5Cv8ZtAYC3r-tJagTWja?dl=0"]
+sharedResourceScope: "The folder contains recordings and the booklet for the first three addresses. The fourth address has its own resources."
 talks:
   - id: "d0a71b6f-af9a-4e2d-974e-114ddac09682"
     title: "The Principles of Christian Healing"

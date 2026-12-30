@@ -3,6 +3,7 @@ title: "When Healing Leads to Deliverance Ministry"
 description: "A 6 session course delivered over 2 Saturdays about when prayer for deliverance is necessary\n\nLed by Bishop Graham at St.Mary's Ashton-on-Mersey. The course included times of prayer ministry in groups. There are two booklets to accompany the teaching. This teaching is controversial.\n\nfirst saturday\n\nsecond saturday"
 topic: "Healing & Deliverance Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/3vd1uc5e6uhzv44/AAA8mQhBZQkPu3qoSZV7BQafa?dl=0", "https://www.dropbox.com/sh/m0xb6lidy1rzjuz/AAA0XyGGb6bFoKl0dlFFT7NEa?dl=0"]
+sharedResourceScope: "Resource 1 covers talks 1–3 and the first booklet. Resource 2 covers talks 4–6, the second booklet, and prayers."
 talks:
   - id: "2feadbe2-43cd-41b2-8e22-804faea47acd"
     title: "The Biblical Evidence and the Apostolic Models"

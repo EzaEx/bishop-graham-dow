@@ -1,4 +1,4 @@
-import { defineCollection } from 'astro:content';
+import { defineCollection, reference } from 'astro:content';
 import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { seriesIdFromFile, seriesTalksLoader } from './loaders/series-talks';
@@ -69,6 +69,8 @@ const series = defineCollection({
     topic: z.string().optional(),
     year: optionalYear,
     sharedResourceUrls: z.array(z.url()).optional(),
+    sharedResourceScope: optionalDescription,
+    relatedTalks: z.array(reference('talks')).optional(),
     talks: z.array(talkFields.extend({
       id: z.uuidv4(),
       topic: z.string().optional(),

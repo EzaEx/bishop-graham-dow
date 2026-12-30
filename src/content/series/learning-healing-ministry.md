@@ -4,6 +4,7 @@ year: 2008
 description: "a weekend course in learning to pray for healing\n\nLed by Bishop Graham's team in Carlisle diocese, Penrith 2008\n\nThe course is in 5 parts and involves group sessions for prayer ministry. The teaching stands in its own right. Talks are by Bishop Graham unless otherwise stated. The course is available in a set of 3 CDs, see resource, CDs"
 topic: "Healing & Deliverance Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/v333hbqwftk5f6r/AADlaxDz5nsqdqWbbVYPfpAKa?dl=0"]
+sharedResourceScope: "Five recordings and a booklet for the whole series."
 talks:
   - id: "754b0e7c-ba42-4dcb-b803-09d68d1b44dd"
     title: "Laying the Basis for a Christian Ministry of Healing"

@@ -4,6 +4,7 @@ year: 2012
 description: "9 consecutive Good Friday meditations Bath Abbey 2012\n\nThese meditations are prepared for nine 20 minute sequences of hymn, reading, address, prayer, silence. Total time of addresses 89 mins. They are available in a set of 2 CDs, see Resources, CDs"
 topic: "The Christian Year"
 sharedResourceUrls: ["https://www.dropbox.com/sh/4n3y8ukclvyzlnt/AABjNpes0QDyq_o32jNnbryVa?dl=0"]
+sharedResourceScope: "Nine recordings, the service outline and the full text of the addresses."
 talks:
   - id: "98e189b3-233d-473f-8a8a-ea15411a1477"
     title: "The Good Shepherd Lays Down His Life For the Sheep"

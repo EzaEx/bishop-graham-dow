@@ -4,6 +4,7 @@ year: 2015
 description: "3 consecutive Good Friday meditations Deane Parish Church, Bolton 2015\n\nThese meditations are prepared for three 30 minute sequences of hymn, reading, address, prayer, silence. Total 67 mins."
 topic: "The Christian Year"
 sharedResourceUrls: ["https://www.dropbox.com/sh/h68hdcsiim3zcvq/AACHcbvHZ5uciV-n3Y3XJJ7ya?dl=0"]
+sharedResourceScope: "One recording of the three addresses, the service outline and the full text of the addresses."
 talks:
   - id: "92ba773e-0f11-4db3-822f-1df158ba3a49"
     title: "Keeping the Vision in the Face of Pain"

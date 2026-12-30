@@ -1,6 +1,6 @@
 ---
 import type { GetStaticPaths } from 'astro';
-import { getCollection, render } from 'astro:content';
+import { getCollection } from 'astro:content';
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import SeriesResources from '../../../components/SeriesResources.astro';
 import { categoryPath, entryLocation, entryMetadata, getArchiveEntries, seriesPath } from '../../../lib/archive';
@@ -17,7 +17,6 @@ export const getStaticPaths = (async () => {
 }) satisfies GetStaticPaths;
 
 const { entry, section, category, series } = Astro.props;
-const { Content } = await render(entry);
 const { title, description } = entry.data;
 const talk = entry.collection === 'written-works' ? undefined : entry.data;
 const seriesOrder = entry.collection === 'seriesTalks' ? entry.data.seriesOrder : undefined;
@@ -47,6 +46,5 @@ const sameResource = recording && recording === transcript;
       </div>
     )}
     {series && <SeriesResources series={series} />}
-    <div class="prose archive-prose"><Content /></div>
   </article>
 </BaseLayout>

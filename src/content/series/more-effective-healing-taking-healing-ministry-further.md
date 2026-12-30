@@ -4,6 +4,7 @@ year: 2018
 description: "a one day course with 3 addresses\n\nLed by Bishop Graham at St. Mary Magdalene Church, Ashton-on-Mersey 2018. This course is intended for those who are already practising healing ministry and are looking to be more effective."
 topic: "Healing & Deliverance Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/1ricyv10188xvpb/AABvQPBoxTZnH-kY1LnbymfIa?dl=0"]
+sharedResourceScope: "Three recordings and a booklet for the whole series."
 talks:
   - id: "3185745b-e803-42be-a08c-51720626ef40"
     title: "Living in the Truth"

@@ -4,6 +4,7 @@ year: 2011
 description: "9 consecutive Good Friday meditations Tonbridge Parish Church 2011\n\nThese meditations are prepared for nine 20 minute sequences of hymn, reading, address, prayer, silence. Total time of addresses 95 mins."
 topic: "The Christian Year"
 sharedResourceUrls: ["https://www.dropbox.com/sh/hg06fdlermh2erz/AACILp6qJwaqSW8VWNwhnTeXa?dl=0"]
+sharedResourceScope: "Nine recordings and the full text of the addresses."
 talks:
   - id: "0adad72e-9bea-4a4b-beba-157926d0dddc"
     title: "Keeping the Vision"

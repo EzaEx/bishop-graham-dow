@@ -6,14 +6,7 @@ interface Props {
 }
 
 const { series } = Astro.props;
-const urls = series.data.sharedResourceUrls ?? [];
-const notes = new Map<string, string>();
-for (const line of series.body?.split('\n') ?? []) {
-  // Archive links may include a note after the Markdown link.
-  const match = line.match(/^\[[^\]]+\]\(<?([^>\s)]+)>?\)[ \t]+(.+)$/);
-  if (match) notes.set(match[1], match[2]);
-}
-const scope = series.body?.match(/^\*\*Resource scope:\*\*[ \t]*(.+)$/m)?.[1];
+const { sharedResourceUrls: urls = [], sharedResourceScope: scope } = series.data;
 ---
 {urls.length > 0 && (
   <section class="series-resources">
@@ -22,7 +15,6 @@ const scope = series.body?.match(/^\*\*Resource scope:\*\*[ \t]*(.+)$/m)?.[1];
       {urls.map((url, index) => (
         <li>
           <a href={url}>Open shared resource{urls.length > 1 && ` ${index + 1}`} <span aria-hidden="true">↗</span></a>
-          {notes.has(url) && <p class="shared-resource-note">{notes.get(url)}</p>}
         </li>
       ))}
     </ul>

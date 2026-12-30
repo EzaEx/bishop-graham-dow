@@ -4,6 +4,7 @@ year: 2015
 description: "Three addresses at a conference at Scargill November 2015"
 topic: "Holy Spirit & Renewal Addresses"
 sharedResourceUrls: ["https://www.dropbox.com/sh/kxt2hrufx2wm4gl/AADcnb4dMs7TcthN7zJHJi2Ia?dl=0"]
+sharedResourceScope: "Three recordings and the accompanying booklet."
 talks:
   - id: "8a39d88e-b517-4a6c-a496-4878b6754e7e"
     title: "The Closeness of the Spiritual Realm"
