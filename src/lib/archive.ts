@@ -1,5 +1,4 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
-import bibleBooks from '../content/bible-books.json';
 
 export interface Category {
   slug: string;
@@ -100,7 +99,7 @@ export const navigation = [
 ];
 
 type StoredTalk = CollectionEntry<'talks'> | CollectionEntry<'seriesTalks'>;
-type TalkEntry = StoredTalk & { topic: Category; location?: string; speakerName?: string };
+type TalkEntry = StoredTalk & { topic: Category; location?: string; speakerName?: string; bibleBookTitle?: string };
 export type ArchiveEntry = TalkEntry | CollectionEntry<'written-works'>;
 type SeriesEntry = CollectionEntry<'series'>;
 
@@ -166,16 +165,18 @@ export function seriesPath(entry: SeriesEntry) {
 }
 
 export async function getTalkEntries(): Promise<TalkEntry[]> {
-  const [standalone, seriesTalks, topics, locations, speakers] = await Promise.all([
+  const [standalone, seriesTalks, topics, locations, speakers, bibleBooks] = await Promise.all([
     getCollection('talks'), getCollection('seriesTalks'), getCollection('topics'), getCollection('locations'),
-    getCollection('speakers'),
+    getCollection('speakers'), getCollection('bible-books'),
   ]);
   const categories = new Map(topics.map((topic) => [topic.id, { slug: topic.id, title: topic.data.title }]));
   const locationTitles = new Map(locations.map((location) => [location.id, location.data.title]));
   const speakerNames = new Map(speakers.map((speaker) => [speaker.id, speaker.data.title]));
+  const bibleBookTitles = new Map(bibleBooks.map(({ data }) => [data.id, data.title]));
   const other = { slug: 'other', title: 'Other Topics' };
   return [...standalone, ...seriesTalks].map((entry) => ({
     ...entry,
+    bibleBookTitle: entry.data.bibleBook ? bibleBookTitles.get(entry.data.bibleBook) : undefined,
     topic: categories.get(entry.data.topic) ?? other,
     location: entry.data.location ? locationTitles.get(entry.data.location) : undefined,
     speakerName: entry.data.speaker?.trim() ? speakerNames.get(entry.data.speaker.trim()) : 'Graham Dow',
@@ -206,14 +207,12 @@ export function dateLabel(date?: Date, year?: number) {
   }).format(date) : year?.toString();
 }
 
-const bibleBookTitles = new Map(bibleBooks.map(({ id, title }) => [id, title]));
-
 export function entryMetadata(entry: ArchiveEntry) {
   const { type, date, year } = entry.data;
   const talk = entry.collection === 'written-works' ? undefined : entry.data;
   return [
     type === 'Other' ? undefined : type,
-    talk?.bibleBook ? bibleBookTitles.get(talk.bibleBook) : undefined,
+    entry.collection === 'written-works' ? undefined : entry.bibleBookTitle,
     dateLabel(date, year),
     entry.collection === 'written-works' ? undefined : entry.speakerName,
     entry.collection === 'written-works' ? undefined : entry.location,

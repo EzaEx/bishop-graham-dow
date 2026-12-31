@@ -107,7 +107,13 @@ const speakers = defineCollection({
   schema: z.object({ title: z.string().trim().min(1) }),
 });
 
+const bibleBooks = defineCollection({
+  loader: glob({ base: './src/content/bible-books', pattern: '*.md' }),
+  schema: z.object({ id: z.uuidv4(), title: z.string().trim().min(1) }),
+});
+
 export const collections = {
+  'bible-books': bibleBooks,
   topics,
   locations,
   speakers,

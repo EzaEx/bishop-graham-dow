@@ -57,8 +57,8 @@ content:
         type: reference
         options:
           collection: bible-books
-          value: '{id}'
-          label: '{title}'
+          value: '{fields.id}'
+          label: '{primary}'
           search: title
       - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
       - name: recordingUrl
@@ -165,8 +165,8 @@ content:
             type: reference
             options:
               collection: bible-books
-              value: '{id}'
-              label: '{title}'
+              value: '{fields.id}'
+              label: '{primary}'
               search: title
           - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
           - name: recordingUrl
@@ -255,9 +255,15 @@ content:
 
   - name: bible-books
     label: Bible Books
-    type: file
-    path: src/content/bible-books.json
-    list: true
+    type: collection
+    path: src/content/bible-books
+    filename:
+      template: '{primary}.md'
+      field: false
+    create:
+      label: Add Bible book
+    view:
+      fields: [title]
     fields:
-      - { name: id, type: uuid, hidden: true }
       - { name: title, label: Book name, type: string, required: true }
+      - { name: id, type: uuid, hidden: true }
