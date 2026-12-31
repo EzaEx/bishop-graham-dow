@@ -51,6 +51,15 @@ content:
           value: '{basename}'
           label: '{primary}'
           search: title
+      - name: bibleBook
+        label: Bible book (if relevant)
+        description: Type to filter the list. To add another choice, use Bible Books in the sidebar.
+        type: reference
+        options:
+          collection: bible-books
+          value: '{id}'
+          label: '{title}'
+          search: title
       - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
       - name: recordingUrl
         label: Recording link (if applicable)
@@ -150,6 +159,15 @@ content:
               value: '{basename}'
               label: '{primary}'
               search: title
+          - name: bibleBook
+            label: Bible book (if relevant)
+            description: Type to filter the list. To add another choice, use Bible Books in the sidebar.
+            type: reference
+            options:
+              collection: bible-books
+              value: '{id}'
+              label: '{title}'
+              search: title
           - { name: durationMinutes, label: Duration in minutes (if applicable), type: number }
           - name: recordingUrl
             label: Recording link (if applicable)
@@ -234,3 +252,12 @@ content:
       fields: [title]
     fields:
       - { name: title, label: Speaker name, type: string, required: true }
+
+  - name: bible-books
+    label: Bible Books
+    type: file
+    path: src/content/bible-books.json
+    list: true
+    fields:
+      - { name: id, type: uuid, hidden: true }
+      - { name: title, label: Book name, type: string, required: true }

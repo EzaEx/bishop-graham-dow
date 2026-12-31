@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import bibleBooks from '../content/bible-books.json';
 
 export interface Category {
   slug: string;
@@ -205,11 +206,14 @@ export function dateLabel(date?: Date, year?: number) {
   }).format(date) : year?.toString();
 }
 
+const bibleBookTitles = new Map(bibleBooks.map(({ id, title }) => [id, title]));
+
 export function entryMetadata(entry: ArchiveEntry) {
   const { type, date, year } = entry.data;
   const talk = entry.collection === 'written-works' ? undefined : entry.data;
   return [
     type === 'Other' ? undefined : type,
+    talk?.bibleBook ? bibleBookTitles.get(talk.bibleBook) : undefined,
     dateLabel(date, year),
     entry.collection === 'written-works' ? undefined : entry.speakerName,
     entry.collection === 'written-works' ? undefined : entry.location,

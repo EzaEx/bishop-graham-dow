@@ -37,6 +37,7 @@ const talkFields = z.object({
   description: optionalDescription,
   location: z.string().optional(),
   speaker: z.string().optional(),
+  bibleBook: z.preprocess(emptyToUndefined, z.uuidv4().optional()),
   durationMinutes: optionalPositiveInteger,
   recordingUrl: optionalUrl,
   transcriptUrl: optionalUrl,
