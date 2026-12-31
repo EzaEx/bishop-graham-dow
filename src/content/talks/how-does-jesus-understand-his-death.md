@@ -8,8 +8,8 @@ description: >-
   of the love of God expressed in Jesus' death. By washing their feet, Jesus in
   seven ways shows his followers his love for humanity as it is expressed in the
   cross. There is an additional reference to Isaiah 53 and Mark's very different
-  understanding of Jesus taking on himself, on the cross, our punishment for
-  sin.
+  but complementary understanding of Jesus taking on himself, on the cross, our
+  punishment for sin.
 
 
   For a similar but shorter Maundy Thursday sermon see The Church Year Sermons,
