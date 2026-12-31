@@ -172,7 +172,8 @@ h2 { font-size: clamp(1.8rem, 3.25vw, 2.85rem); letter-spacing: -.025em; }
 
 .site-footer { background: var(--plum-dark); color: #eadbd8; }
 .footer-layout { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem 2rem; padding-block: 1.7rem; }
-.footer-brand { color: #fff4e7; font: 1.35rem var(--heading); text-decoration: none; }
+.footer-brand { display: inline-flex; align-items: center; gap: .55rem; color: #fff4e7; font: 1.35rem var(--heading); text-decoration: none; }
+.footer-brand .wordmark-cross { color: inherit; }
 .footer-layout p { font-size: .87rem; margin-top: .2rem; }
 .footer-layout nav { display: flex; gap: .6rem 1.2rem; flex-wrap: wrap; }
 .footer-layout nav a { color: #fff0df; font-size: .9rem; }

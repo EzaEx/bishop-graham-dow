@@ -54,7 +54,10 @@ const isSearchPage = Astro.url.pathname.replace(/\/$/, '') === '/search';
     <footer class="site-footer">
       <div class="wrap footer-layout">
         <div>
-          <a class="footer-brand" href="/">{siteName}</a>
+          <a class="footer-brand" href="/">
+            <span class="wordmark-cross" aria-hidden="true"></span>
+            <span>{siteName}</span>
+          </a>
           <p>Christian teaching archive</p>
         </div>
         <nav aria-label="Footer">
