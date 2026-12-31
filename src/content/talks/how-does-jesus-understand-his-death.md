@@ -1,5 +1,5 @@
 ---
-title: How Does Jesus Understand His Death?
+title: Maundy Thursday - How Does Jesus Understand His Death?
 type: Address
 date: 2011-03-28
 year: 2011
