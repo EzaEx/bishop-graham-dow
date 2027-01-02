@@ -1,11 +1,13 @@
 ---
 title: With Jesus to Freedom (1)
 description: >-
-  3 consecutive Good Friday meditations Deane Parish Church, Bolton 2015
+  3 consecutive Good Friday meditations on St. Luke's Passion of Christ at Deane
+  Parish Church, Bolton 2015
 
 
   These meditations are prepared for three 30 minute sequences of hymn, reading,
-  address, prayer, silence. The readings are included. Total mins.
+  address, prayer, silence. The readings are included in the audio recording
+  Total 67 mins.
 topic: christian-year
 year: 2015
 sharedResourceUrls:
