@@ -1,13 +1,23 @@
 ---
 title: With Jesus to Freedom (1)
 description: >-
-  3 consecutive Good Friday meditations on St. Luke's Passion of Christ at Deane
+  3 consecutive Good Friday meditations on Luke's Passion of Christ at Deane
   Parish Church, Bolton, 2015
 
 
-  These meditations are prepared for three 30 minute sequences of hymn, reading,
-  address, prayer, silence. The readings are included in the audio recording.
-  Total 67 mins.
+  Speaking on the account of Christ's passion always moves me: it is the heart
+  of the gospel. It is very good news. 
+
+  St. Luke takes us through Christ's suffering with its climax in Gethsemene. In
+  that ordeal Jesus is strengthened by an angel. He then moves positively to
+  victory giving salvation from the cross to a penitent thief. 
+
+  The readings from Luke 22 and 23 are included in the meditation but it may be
+  helpful as you listen to have the text open to follow. 
+
+
+  The meditations were offered in three 30 minute sequences of hymn, reading,
+  address, prayer, silence.  Total 67 mins.
 topic: christian-year
 year: 2015
 sharedResourceUrls:
