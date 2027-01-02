@@ -1,14 +1,22 @@
 ---
 title: With Jesus to the Cross
 description: >-
-  3 consecutive evening addresses on St Mark's account of Christ's Passion
+  3 consecutive evening addresses on St Mark's Passion of Christ at Deane Parish
+  Church, Bolton, 2015.
 
 
-  Holy Week 2015 Deane Parish Church, Bolton
+  Speaking on the accounts of Christ's Passion always moves me. It is the heart
+  of the gospel. It is very good news. 
+
+  Mark sees Jesus in his death on the cross as taking our place as foretold of
+  the Lord's servant in Isaiah 53. The relevant reading from Mark 14 or 15 is
+  included in each recording. You may find it helpful to have the text open to
+  follow.
 
 
-  The series is introduced by a sermon on Palm Sunday see Sermons -Holy Week
-  Sermons
+
+  This series from Mark is introduced by a sermon on Palm Sunday see Sermons
+  -Holy Week Sermons
 topic: christian-year
 year: 2015
 talks:
